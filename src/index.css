@@ -1,0 +1,219 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #090e17;
+    color: #f1f5f9;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: #090e17;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -15%, rgba(56, 189, 248, 0.08), transparent 65%),
+      linear-gradient(to right, rgba(30, 41, 59, 0.25) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(30, 41, 59, 0.25) 1px, transparent 1px);
+    background-size: 100% 100%, 44px 44px, 44px 44px;
+    background-attachment: fixed;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Custom sleek range slider */
+  input[type="range"].ep-range {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    border-radius: 999px;
+    background: #1e293b;
+    outline: none;
+  }
+
+  input[type="range"].ep-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #38bdf8;
+    border: 3px solid #090e17;
+    box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5);
+    cursor: pointer;
+    transition: transform 0.15s ease;
+  }
+
+  input[type="range"].ep-range::-webkit-slider-thumb:hover {
+    transform: scale(1.12);
+  }
+
+  input[type="range"].ep-range::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: #38bdf8;
+    border: 3px solid #090e17;
+    cursor: pointer;
+  }
+
+  /* Custom thin scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(71, 85, 105, 0.5);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.75);
+  }
+}
+
+/* Animated electrical current dash flow */
+@keyframes ep-flow {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.ep-current-flow {
+  stroke-dasharray: 6 6;
+  animation: ep-flow 1.1s linear infinite;
+}
+
+.ep-glow-card {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.ep-glow-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.72;
+  transition: opacity 0.25s ease;
+  background: radial-gradient(
+    260px circle at var(--mx, 28%) var(--my, 18%),
+    var(--glow-color, rgba(56, 189, 248, 0.22)),
+    transparent 70%
+  );
+}
+
+.ep-glow-card:hover::before,
+.ep-glow-card:focus-visible::before {
+  opacity: 1;
+}
+
+.ep-glow-card::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 16%;
+  right: 16%;
+  height: 1px;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--glow-edge, rgba(56, 189, 248, 0.65)),
+    transparent
+  );
+  opacity: 0.75;
+  transition: opacity 0.25s ease, left 0.25s ease, right 0.25s ease;
+}
+
+.ep-glow-card:hover::after {
+  left: 6%;
+  right: 6%;
+  opacity: 1;
+}
+
+/* Living LED light animations */
+@keyframes ep-rgb-flow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes ep-led-shimmer {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(210%);
+  }
+}
+
+@keyframes ep-led-breathe {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(0.985);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.03);
+  }
+}
+
+@keyframes ep-led-pulse-dot {
+  0%, 100% {
+    box-shadow: 0 0 4px 1px rgba(45, 212, 191, 0.75);
+    opacity: 0.85;
+  }
+  50% {
+    box-shadow: 0 0 11px 3px rgba(250, 204, 21, 0.9);
+    opacity: 1;
+  }
+}
+
+.ep-rgb-animated {
+  background-size: 260% 260%;
+  animation: ep-rgb-flow 4.5s ease-in-out infinite;
+}
+
+.ep-led-shimmer {
+  animation: ep-led-shimmer 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.ep-led-breathe {
+  animation: ep-led-breathe 3.2s ease-in-out infinite;
+}
+
+.ep-led-menu-dot {
+  animation: ep-led-pulse-dot 2.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ep-current-flow,
+  .ep-rgb-animated,
+  .ep-led-shimmer,
+  .ep-led-breathe,
+  .ep-led-menu-dot {
+    animation: none;
+  }
+}

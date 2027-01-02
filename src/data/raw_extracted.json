@@ -1,0 +1,1212 @@
+{
+  "PRL": {
+    "ua": {
+      "back": "← Назад",
+      "badge": "RD 614/2001 · PRL",
+      "title": "🛡️ Техніка безпеки (PRL)",
+      "lead": "Пам’ятка перед роботою в електроустановці за іспанським Real Decreto 614/2001. П’ять золотих правил (додаток II) виконують по порядку щоразу, коли роботу можна зробити без напруги. Екран не замінює курс PRL, дозвіл роботодавця і процедуру компанії.",
+      "goldTitle": "1 · 5 золотих правил",
+      "goldSub": "Las 5 Reglas de Oro — чек-лист перед початком",
+      "goldIntro": "Порядок фіксований. Пропускати крок не можна. Захист знімають у зворотному порядку і лише після закінчення роботи.",
+      "reset": "Скинути",
+      "progress": "Відмічено {n} із 5",
+      "allDone": "Усі п’ять пунктів відмічені. До роботи переходь лише якщо кожен крок справді виконаний, а не лише відмічений.",
+      "steps": [
+        {
+          "tag": "Крок 1 · Desconexión",
+          "title": "Повне відключення",
+          "points": [
+            "Розірви всі джерела, які можуть подати напругу на місце роботи: ввід, другий ввід, резервний генератор, ДБЖ/UPS, сонячний інвертор, акумулятори і конденсатори, що тримають заряд.",
+            "Розрив має бути видимим або з однозначною індикацією положення апарата. Кнопка «вимкнено» на самому обладнанні відключенням не вважається.",
+            "Перевір зворотне живлення: інший кінець кабелю, сусідня секція, переносний генератор, інвертор, який ще бачить мережу."
+          ]
+        },
+        {
+          "tag": "Крок 2 · Bloqueo y señalización",
+          "title": "Блокування від повторного ввімкнення",
+          "points": [
+            "Навісний замок (LOTO) на автомат, рубильник або привід роз’єднувача. Ключ лишається в того, хто працює.",
+            "Табличка на апараті: «Не вмикати! Працюють люди» / «No conectar. Trabajan personas».",
+            "Кілька людей — замок кожного. Знімає блокування лише той, хто його повісив, і лише коли його робота закінчена.",
+            "Якщо апарат не замикається напряму, блокуй привід і закрий доступ до рукоятки так, щоб стороння людина не змогла увімкнути."
+          ]
+        },
+        {
+          "tag": "Крок 3 · Verificar ausencia de tensión",
+          "title": "Перевірка відсутності напруги",
+          "points": [
+            "Лише справним двополюсним вказівником, розрахованим на цю напругу. На високій напрузі — детектор на ізолюючій штанзі, з безпечної відстані.",
+            "Перевір прилад до вимірювання і після нього на завідомо живому джерелі. Якщо після заміру на живому джерелі прилад мовчить — замір недійсний.",
+            "Перевір кожну фазу відносно землі і кожну фазу відносно інших фаз. Перевір і нуль: після обриву або чужого кола він теж може бути під напругою.",
+            "Однополюсна викрутка-індикатор для допуску до роботи не підходить."
+          ]
+        },
+        {
+          "tag": "Крок 4 · Puesta a tierra y en cortocircuito",
+          "title": "Заземлення та закорочення",
+          "points": [
+            "Став заземлення з боку, звідки може з’явитися напруга, якомога ближче до місця роботи. Якщо можна — так, щоб закоротку було видно з робочого місця.",
+            "Порядок приєднання: спочатку до землі (контур або тимчасовий електрод), і лише потім до фаз. Знімають навпаки: спочатку з фаз, потім із землі.",
+            "У низькій напрузі, якщо заземлити і закоротити технічно неможливо, додаток II RD 614/2001 вимагає інші рівноцінні заходи. Їх задає процедура, а не імпровізація на місці.",
+            "До підтвердження відсутності напруги провідників не торкайся. На класі напруги, де це потрібно, накладай переносне заземлення ізолюючою штангою."
+          ]
+        },
+        {
+          "tag": "Крок 5 · Señalización y delimitación",
+          "title": "Огородження зони і захист від сусідніх частин",
+          "points": [
+            "Закрий сусідні струмоведучі частини, що лишилися під напругою: ізолюючі накладки, ковпаки, ширми, бар’єри.",
+            "Огороди робочу зону стрічкою безпеки, знаками і фізичним бар’єром, щоб інша людина не зайшла і не зняла захист.",
+            "Знаки читаються з кожного підходу до зони. Цей захист знімають останнім, після завершення робіт."
+          ]
+        }
+      ],
+      "epiTitle": "2 · ЗІЗ та інструмент",
+      "epiSub": "EPI · EN 60903 / EN 397 / IEC 60900",
+      "epi": [
+        {
+          "title": "Діелектричні рукавички (EN 60903)",
+          "points": [
+            "Перед кожним одяганням перевір герметичність повітрям: закрути манжет, надуй рукавичку і стисни. Шипіння, спад повітря або міхур — у брак.",
+            "Оглянь обидва боки: тріщина, прокол, липкість, слід мастила чи хімії, здутий шов, прострочений контроль.",
+            "Поверх гуми обов’язково шкіряні накладки від порізів і проколів. Шкіра сама по собі не ізолює.",
+            "Зберігай сухими, не складай у тугий клубок, тримай окремо від різального інструмента. Клас має покривати реальну робочу напругу.",
+            "Мережа 230/400 В: мінімум клас 00 (до 500 В змінного струму). У щитах низької напруги в Іспанії беруть клас 0 (до 1000 В)."
+          ]
+        },
+        {
+          "title": "Голова та обличчя",
+          "points": [
+            "Діелектрична каска без металевих елементів: EN 397 і, для низької напруги, електроізоляційна EN 50365 клас 0 (установки до 1000 В змінного струму).",
+            "Металеві значки, фольговані наклейки і металева арматура на касці не лишають.",
+            "Щиток обличчя від електричної дуги (arc flash) із дуговим рейтингом. Окуляри від пилу дугу не замінюють. Щиток носять разом із каскою."
+          ]
+        },
+        {
+          "title": "Одяг та взуття",
+          "points": [
+            "Діелектричні черевики або боти без металевого підноска, цвяхів і металевої устілки. Мокра або пробита підошва клас не тримає.",
+            "Одяг вогнестійкий і антистатичний. Де є ризик дуги — комплект із дуговим рейтингом (орієнтир IEC 61482 / EN ISO 11612).",
+            "Заборонена синтетика, яка плавиться і вплавляється в шкіру.",
+            "Зніми кільця, каблучки, ланцюжки, металевий годинник, браслети, ключі з кишень і бейдж на металевому затискачі."
+          ]
+        },
+        {
+          "title": "Захист робочого місця",
+          "points": [
+            "Діелектричний килимок потрібного класу: перед роботою перевір, що він сухий, без тріщин, проколів і струмопровідного бруду. Мокрий килимок не ізолює.",
+            "Ізолюючі штанги і діелектричні кліщі для запобіжників — лише свого класу напруги, сухі, з читабельною маркою і без тріщин покриття.",
+            "Не стій на металевій підлозі, кришці щита чи мокрій землі без справного ізолюючого засобу під ногами."
+          ]
+        },
+        {
+          "title": "Інструмент VDE / IEC 60900 до 1000 В",
+          "points": [
+            "Ручний інструмент із подвійною ізоляцією. Мають читатися марка IEC 60900 і знак подвійного трикутника.",
+            "Перед роботою перевір покриття по всій довжині: поріз, пропал, оголений метал біля жала — інструмент не використовувати.",
+            "Пошкоджену ізоляцію заборонено «лікувати» ізоляційною стрічкою, нагрівом або надпилом жала. Стрічка не повертає клас 1000 В."
+          ]
+        }
+      ],
+      "gloveCaption": "Класи рукавичок EN 60903 — максимальна робоча напруга",
+      "gloveHead": [
+        "Клас",
+        "Змінна, макс.",
+        "Постійна, макс."
+      ],
+      "gloveNote": "У таблиці робоча напруга, не випробувальна. Випробувальна вища — нею не користуються як дозволом «працювати до стількох вольт». Шкіряні накладки в клас ізоляції не входять. Періодичні електричні випробування — за інструкцією виробника і процедурою компанії; огляд і надування роблять перед кожним використанням.",
+      "distTitle": "3 · Під напругою та відстані",
+      "distSub": "RD 614/2001, додаток I, таблиця 1",
+      "live": [
+        "Базове правило — робота без напруги за п’ятьма золотими правилами. У зону небезпеки входить лише кваліфікований персонал із письмовою процедурою, спеціальним інструментом і дозволом роботодавця.",
+        "Якщо зону не можна точно позначити і втримати, бери більшу відстань DPROX-2, а не оцінку «на око».",
+        "Другу руку не тримай на заземленому корпусі, поки перша біля струмоведучих частин."
+      ],
+      "bansTitle": "Категоричні заборони",
+      "bans": [
+        "Роботи під напругою у вологих приміщеннях, під час грози, при поганому освітленні та поодинці.",
+        "Робота мокрими або спітнілими руками.",
+        "Металеві драбини, стрем’янки і металеві рулетки біля неізольованих струмоведучих частин. Лише суха склопластикова (діелектрична) драбина, і її не спирають на шини."
+      ],
+      "distCaption": "Мінімальні відстані до неізольованих частин під напругою",
+      "distHead": [
+        "Un",
+        "DPEL-1",
+        "DPEL-2",
+        "DPROX-1",
+        "DPROX-2"
+      ],
+      "uLe1": "≤ 1 кВ",
+      "kv": "кВ",
+      "distLegend": "Сантиметри від неізольованої струмоведучої частини, якщо немає фізичного бар’єра, який сам закриває від дотику і дуги (таблиця 1 додатка I RD 614/2001). DPEL — зовнішня межа зони небезпеки: усередині неї незахищений працівник уже працює під напругою. DPEL-1 — коли є ризик атмосферної перенапруги, DPEL-2 — коли його немає. DPROX — зовнішня межа зони наближення, з якої зону небезпеки можна перетнути випадково. DPROX-1 — якщо робочу зону можна точно обмежити і контролювати, DPROX-2 — якщо ні. Між рядками таблиці відстань рахують лінійною інтерполяцією. Для низької напруги (≤ 1 кВ): зона небезпеки 50 см, зона наближення 70 см або 3 м.",
+      "pasTitle": "4 · Допомога при ураженні струмом",
+      "pasSub": "Протокол PAS — Proteger, Avisar, Socorrer",
+      "sosTitle": "УРАЖЕННЯ ЕЛЕКТРИЧНИМ СТРУМОМ",
+      "sosLead": "Спочатку розірви коло. Поки потерпілий у колі, голі руки його вбивають і тебе теж. Якщо диспетчер 112 дає інші команди — виконуй їх.",
+      "call": "📞 Подзвонити 112",
+      "callHint": "Єдиний екстрений номер в Іспанії. Дзвінок безкоштовний.",
+      "pas": [
+        {
+          "title": "Крок 1 — ЗАХИСТ (Proteger)",
+          "points": [
+            "НЕ ТОРКАЙСЯ потерпілого голими руками і не торкайся проводу.",
+            "Спочатку вимкни рубильник, автомат або витягни вилку.",
+            "Якщо вимкнути неможливо — відкинь провід або відтягни людину сухим непровідним предметом: дерев’яна палиця, суха дошка, пластик, сухий одяг. Стань на сухий діелектричний килимок або на сухі дошки.",
+            "При напрузі понад 1000 В (обірваний провід лінії, трансформатор, високовольтний апарат) не підходь ближче ніж на 8–10 метрів: навколо точки замикання на землю є крокова напруга. Радіус може бути більшим — якщо сумніваєшся, тримайся далі і чекай енергокомпанію.",
+            "Відходь «гусячим кроком»: підошви не відривай від землі, ступні тримай разом. Не ставай другим потерпілим."
+          ]
+        },
+        {
+          "title": "Крок 2 — ВИКЛИК (Avisar)",
+          "points": [
+            "Одразу подзвони 112. Якщо ти лишаєшся з людиною — хай дзвонить той, хто поруч.",
+            "Чітко назви адресу або орієнтир. Скажи: «ураження електричним струмом», скільки людей, чи є свідомість і дихання, чи лінія ще може бути під напругою.",
+            "Слухавку не клади першим. Виконуй те, що каже диспетчер."
+          ]
+        },
+        {
+          "title": "Крок 3 — ДОПОМОГА (Socorrer)",
+          "points": [
+            "Лише коли коло гарантовано розімкнене. Перевір свідомість (озовись і стисни плече) і дихання — не довше 10 секунд.",
+            "Нормального дихання немає — одразу серцево-легенева реанімація. Дорослий: 30 натискань по центру грудини глибиною 5–6 см, частота 100–120 на хвилину, потім 2 видихи. Повторюй без пауз.",
+            "Якщо видихи робити не вмієш або немає захисту для рота — безперервні натискання без вдихів, доки не приїде швидка або людина не почне нормально дихати.",
+            "Є дефібрилятор DEA/AED — увімкни його і роби тільки те, що каже голосова підказка. У момент розряду ніхто не торкається людини.",
+            "Дихає, але без свідомості — стійке бічне положення. Контролюй дихання до медиків. Не давай пити, не тряси і не обливай водою."
+          ]
+        },
+        {
+          "title": "Крок 4 — Опіки та госпіталізація",
+          "points": [
+            "Електричні опіки накрий стерильною сухою пов’язкою або чистою сухою тканиною.",
+            "Не масти кремом, олією, зубною пастою. Не проколюй пухирі. Не відривай прилиплий одяг. Великі опіки не клади на лід.",
+            "Лікар обов’язковий, навіть якщо людина опритомніла і каже, що все добре: є ризик пізньої зупинки серця і прихованих пошкоджень. Не залишай потерпілого самого."
+          ]
+        }
+      ],
+      "foot": "Польова пам’ятка за RD 614/2001 (BOE) і звичайним протоколом першої допомоги дорослим. Вона не замінює навчання, медичний курс і письмову процедуру компанії. Відстані — таблиця 1 додатка I; п’ять правил — додаток II того самого королівського декрету."
+    },
+    "es": {
+      "back": "← Volver",
+      "badge": "RD 614/2001 · PRL",
+      "title": "🛡️ Seguridad Eléctrica (PRL)",
+      "lead": "Recordatorio de campo según el Real Decreto 614/2001. Las cinco reglas de oro (anexo II) se cumplen en ese orden cada vez que el trabajo puede hacerse sin tensión. Esta pantalla no sustituye la formación PRL, la autorización del empresario ni el procedimiento de la empresa.",
+      "goldTitle": "1 · 5 reglas de oro",
+      "goldSub": "Lista de comprobación antes de empezar",
+      "goldIntro": "El orden es fijo. No se salta ningún paso. La protección se retira en orden inverso y solo al terminar el trabajo.",
+      "reset": "Reiniciar",
+      "progress": "Marcadas {n} de 5",
+      "allDone": "Las cinco están marcadas. Empieza solo si cada paso se ha hecho de verdad, no solo marcado.",
+      "steps": [
+        {
+          "tag": "Paso 1 · Desconexión",
+          "title": "Desconexión total",
+          "points": [
+            "Abre todas las fuentes que puedan dar tensión al punto de trabajo: acometida, segunda alimentación, grupo electrógeno, SAI/UPS, inversor solar, baterías y condensadores que conserven carga.",
+            "El corte debe ser visible o con indicación inequívoca de la posición del aparato. El botón de apagado del equipo no es una desconexión.",
+            "Comprueba la realimentación: el otro extremo del cable, la sección vecina, un grupo portátil o un inversor que siga viendo la red."
+          ]
+        },
+        {
+          "tag": "Paso 2 · Bloqueo y señalización",
+          "title": "Bloqueo contra la reconexión",
+          "points": [
+            "Candado (LOTO) en el automático, el seccionador o su mando. La llave se queda con quien trabaja.",
+            "Cartel en el aparato: «No conectar. Trabajan personas».",
+            "Varias personas, un candado cada una. Solo retira el bloqueo quien lo puso, y solo cuando su trabajo ha terminado.",
+            "Si el aparato no admite candado, bloquea el mando e impide el acceso a la maneta para que un tercero no pueda conectar."
+          ]
+        },
+        {
+          "tag": "Paso 3 · Verificar ausencia de tensión",
+          "title": "Verificar ausencia de tensión",
+          "points": [
+            "Solo con un verificador bipolar en buen estado, adecuado a esa tensión. En alta tensión, detector sobre pértiga aislante y desde zona segura.",
+            "Prueba el aparato en una fuente con tensión conocida antes de medir y otra vez después. Si tras la medida no responde en la fuente viva, la medida no vale.",
+            "Comprueba cada fase respecto a tierra y cada fase respecto a las demás. Comprueba también el neutro: puede quedar en tensión por una rotura o por otro circuito.",
+            "Un buscapolos unipolar no sirve para autorizar el trabajo."
+          ]
+        },
+        {
+          "tag": "Paso 4 · Puesta a tierra y en cortocircuito",
+          "title": "Puesta a tierra y en cortocircuito",
+          "points": [
+            "Coloca la tierra por el lado por donde pueda aparecer tensión, lo más cerca posible del trabajo y, si se puede, visible desde el punto de trabajo.",
+            "Orden de conexión: primero a tierra (red de tierra o electrodo provisional) y solo después a las fases. Al retirar: primero las fases y al final la tierra.",
+            "En baja tensión, si no es posible poner a tierra y en cortocircuito, el anexo II del RD 614/2001 exige otras medidas de protección equivalentes. Las fija el procedimiento, no la improvisación.",
+            "No toques los conductores hasta confirmar la ausencia de tensión. Cuando corresponda a la tensión, coloca la tierra portátil con pértiga aislante."
+          ]
+        },
+        {
+          "tag": "Paso 5 · Señalización y delimitación",
+          "title": "Delimitar la zona y proteger las partes próximas",
+          "points": [
+            "Cubre las partes en tensión vecinas que sigan activas: capuchones y perfiles aislantes, pantallas y barreras.",
+            "Delimita la zona con cinta, señales y una barrera física para que nadie entre ni retire la protección.",
+            "Las señales se leen desde cada acceso. Esta protección es la última que se quita, al terminar el trabajo."
+          ]
+        }
+      ],
+      "epiTitle": "2 · EPI y herramienta",
+      "epiSub": "EN 60903 / EN 397 / IEC 60900",
+      "epi": [
+        {
+          "title": "Guantes dieléctricos (EN 60903)",
+          "points": [
+            "Antes de cada uso, prueba de hermeticidad con aire: enrolla el puño, infla el guante y aprieta. Un silbido, una pérdida o una burbuja lo inutilizan.",
+            "Revisa las dos caras: grieta, pinchazo, pegajosidad, restos de grasa o químico, costura hinchada o revisión caducada.",
+            "Encima del guante de goma, sobreguante de cuero contra cortes y pinchazos. El cuero no aísla.",
+            "Guárdalos secos, sin doblarlos en una bola, separados de la herramienta que pueda cortarlos. La clase debe cubrir la tensión real de trabajo.",
+            "Red de 230/400 V: mínimo clase 00 (hasta 500 V en alterna). En cuadros de baja tensión en España se usa clase 0 (hasta 1000 V)."
+          ]
+        },
+        {
+          "title": "Cabeza y cara",
+          "points": [
+            "Casco dieléctrico sin piezas metálicas: EN 397 y, en baja tensión, casco eléctricamente aislante EN 50365 clase 0 (instalaciones hasta 1000 V en alterna).",
+            "No dejes chapas metálicas, adhesivos metalizados ni accesorios metálicos en el casco.",
+            "Pantalla facial contra arco eléctrico (arc flash) con calificación de arco. Unas gafas de polvo no sustituyen la pantalla. La pantalla se lleva junto con el casco."
+          ]
+        },
+        {
+          "title": "Ropa y calzado",
+          "points": [
+            "Botas o zapatos dieléctricos sin puntera metálica, sin clavos y sin plantilla metálica. Una suela mojada o perforada no mantiene la clase.",
+            "Ropa ignífuga y antiestática. Si hay riesgo de arco, conjunto con calificación de arco (referencia IEC 61482 / EN ISO 11612).",
+            "Prohibida la fibra sintética que se funde y se pega a la piel.",
+            "Quítate anillos, cadenas, reloj metálico, pulseras, llaves en los bolsillos y la tarjeta con pinza metálica."
+          ]
+        },
+        {
+          "title": "Protección del puesto de trabajo",
+          "points": [
+            "Alfombra aislante de la clase necesaria: antes de trabajar comprueba que está seca, sin grietas, pinchazos ni suciedad conductora. Una alfombra mojada no aísla.",
+            "Pértigas aislantes y tenazas dieléctricas para fusibles, solo de la clase de tensión del trabajo, secas, con marcado legible y sin grietas en el revestimiento.",
+            "No te apoyes en suelo metálico, tapa de cuadro o terreno mojado si bajo los pies no hay un medio aislante en buen estado."
+          ]
+        },
+        {
+          "title": "Herramienta VDE / IEC 60900 hasta 1000 V",
+          "points": [
+            "Herramienta de mano con doble aislamiento. Deben leerse el marcado IEC 60900 y el doble triángulo.",
+            "Antes de trabajar recorre el aislamiento: un corte, una quemadura o metal visto junto a la boca inutilizan la herramienta.",
+            "Prohibido reparar el aislamiento con cinta, calor o limando la punta. La cinta no devuelve la clase de 1000 V."
+          ]
+        }
+      ],
+      "gloveCaption": "Clases de guantes EN 60903 — tensión máxima de utilización",
+      "gloveHead": [
+        "Clase",
+        "Alterna, máx.",
+        "Continua, máx."
+      ],
+      "gloveNote": "La tabla es tensión de utilización, no tensión de ensayo. La de ensayo es más alta y no autoriza a trabajar hasta ese valor. Los sobreguantes de cuero no forman parte de la clase aislante. Los ensayos eléctricos periódicos siguen al fabricante y al procedimiento de la empresa; la revisión visual y el inflado se hacen antes de cada uso.",
+      "distTitle": "3 · En tensión y distancias",
+      "distSub": "RD 614/2001, anexo I, tabla 1",
+      "live": [
+        "La regla de base es trabajar sin tensión con las cinco reglas de oro. En la zona de peligro solo entra personal cualificado, con procedimiento escrito, herramienta específica y autorización del empresario.",
+        "Si no puedes delimitar la zona con precisión y controlar que no se traspasa, aplica la distancia mayor DPROX-2, no una estimación a ojo.",
+        "No apoyes la otra mano en una masa puesta a tierra mientras la primera está junto a partes activas."
+      ],
+      "bansTitle": "Prohibiciones tajantes",
+      "bans": [
+        "Trabajos en tensión en locales húmedos, durante una tormenta, con mala iluminación o en solitario.",
+        "Trabajar con las manos mojadas o sudadas.",
+        "Escaleras metálicas, tijeras metálicas y flexómetros metálicos junto a partes activas desnudas. Solo escalera seca de fibra de vidrio (dieléctrica), y no se apoya sobre las barras."
+      ],
+      "distCaption": "Distancias mínimas a partes activas desnudas",
+      "distHead": [
+        "Un",
+        "DPEL-1",
+        "DPEL-2",
+        "DPROX-1",
+        "DPROX-2"
+      ],
+      "uLe1": "≤ 1 kV",
+      "kv": "kV",
+      "distLegend": "Centímetros desde la parte activa desnuda cuando no hay una barrera física que impida por sí misma el contacto y el arco (tabla 1 del anexo I del RD 614/2001). DPEL es el límite exterior de la zona de peligro: dentro de ella, un trabajador desprotegido ya está en un trabajo en tensión. DPEL-1 si hay riesgo de sobretensión por rayo; DPEL-2 si no lo hay. DPROX es el límite exterior de la zona de proximidad, desde la que se puede invadir la zona de peligro. DPROX-1 cuando la zona de trabajo se puede delimitar y controlar con precisión; DPROX-2 cuando no. Entre filas, la distancia se calcula por interpolación lineal. En baja tensión (≤ 1 kV): zona de peligro 50 cm, zona de proximidad 70 cm o 3 m.",
+      "pasTitle": "4 · Auxilio tras un choque eléctrico",
+      "pasSub": "Protocolo PAS — Proteger, Avisar, Socorrer",
+      "sosTitle": "CHOQUE ELÉCTRICO",
+      "sosLead": "Primero abre el circuito. Mientras la persona sigue en el circuito, las manos desnudas os matan a los dos. Si el operador del 112 da otras instrucciones, síguelas.",
+      "call": "📞 Llamar al 112",
+      "callHint": "Número único de emergencias en España. La llamada es gratuita.",
+      "pas": [
+        {
+          "title": "Paso 1 — PROTEGER (Proteger)",
+          "points": [
+            "NO TOQUES a la víctima con las manos desnudas ni toques el conductor.",
+            "Corta primero el interruptor, el automático o desenchufa.",
+            "Si no puedes cortar, aparta el cable o arrastra a la persona con un objeto seco y no conductor: palo de madera, tabla seca, plástico o ropa seca. Apóyate sobre una alfombra dieléctrica seca o sobre tablas secas.",
+            "Por encima de 1000 V (cable de línea caído, transformador, aparamenta de alta tensión) no te acerques a menos de 8–10 metros: alrededor del punto de contacto con el suelo hay tensión de paso. El radio puede ser mayor; si dudas, quédate más lejos y espera a la compañía.",
+            "Aléjate con pasos cortos, sin despegar las suelas del suelo y con los pies juntos. No te conviertas en la segunda víctima."
+          ]
+        },
+        {
+          "title": "Paso 2 — AVISAR (Avisar)",
+          "points": [
+            "Llama al 112 de inmediato. Si tú te quedas con la persona, que llame quien esté al lado.",
+            "Di la dirección o una referencia clara. Indica «choque eléctrico», cuántas personas hay, si responden y respiran, y si la línea puede seguir en tensión.",
+            "No cuelgues tú primero. Haz lo que indique el operador."
+          ]
+        },
+        {
+          "title": "Paso 3 — SOCORRER (Socorrer)",
+          "points": [
+            "Solo con el circuito abierto de forma segura. Comprueba la consciencia (háblale y sacude el hombro) y la respiración, no más de 10 segundos.",
+            "Si no respira con normalidad, empieza ya la reanimación. Adulto: 30 compresiones en el centro del esternón, 5–6 cm de profundidad, ritmo de 100–120 por minuto, y después 2 insuflaciones. Repite sin parar.",
+            "Si no sabes insuflar o no tienes protección para la boca, compresiones continuas sin ventilaciones hasta que llegue la ambulancia o la persona respire con normalidad.",
+            "Si hay desfibrilador DEA/DESA, enciéndelo y haz solo lo que diga la voz. Nadie toca a la persona en el momento de la descarga.",
+            "Si respira pero está inconsciente, posición lateral de seguridad. Vigila la respiración hasta que lleguen los sanitarios. No des de beber, no zarandees y no eches agua."
+          ]
+        },
+        {
+          "title": "Paso 4 — Quemaduras y hospital",
+          "points": [
+            "Cubre las quemaduras eléctricas con un apósito estéril seco o con un paño limpio y seco.",
+            "No apliques cremas, aceite ni pasta de dientes. No pinches las ampollas. No arranques la ropa pegada. No pongas hielo sobre quemaduras extensas.",
+            "El reconocimiento médico es obligatorio aunque la persona se recupere y diga que está bien: hay riesgo de parada cardíaca tardía y de lesiones ocultas. No la dejes sola."
+          ]
+        }
+      ],
+      "foot": "Recordatorio de campo según el RD 614/2001 (BOE) y el protocolo habitual de primeros auxilios en adultos. No sustituye la formación, el curso sanitario ni el procedimiento escrito de la empresa. Distancias: tabla 1 del anexo I. Cinco reglas: anexo II del mismo real decreto."
+    },
+    "en": {
+      "back": "← Back",
+      "badge": "RD 614/2001 · PRL",
+      "title": "🛡️ Electrical Safety (PRL)",
+      "lead": "Field card for electrical work under Spanish Royal Decree 614/2001. The five golden rules (Annex II) are done in that order whenever the job can be done dead. This screen does not replace PRL training, the employer authorisation, or the company procedure.",
+      "goldTitle": "1 · 5 golden rules",
+      "goldSub": "Las 5 Reglas de Oro — checklist before you start",
+      "goldIntro": "The order is fixed. No step is skipped. Protection comes off in reverse order, and only after the work is finished.",
+      "reset": "Reset",
+      "progress": "Ticked {n} of 5",
+      "allDone": "All five are ticked. Start work only if each step was actually done, not merely ticked.",
+      "steps": [
+        {
+          "tag": "Step 1 · Desconexión",
+          "title": "Full disconnection",
+          "points": [
+            "Open every source that can put voltage on the work point: supply, second supply, standby generator, UPS, solar inverter, batteries, and capacitors that still hold charge.",
+            "The break must be visible, or the device must show its position without doubt. An off button on the equipment is not a disconnection.",
+            "Check back-feed: the other end of the cable, the next section, a portable generator, or an inverter that still sees the grid."
+          ]
+        },
+        {
+          "tag": "Step 2 · Bloqueo y señalización",
+          "title": "Lockout against re-energising",
+          "points": [
+            "A padlock (LOTO) on the breaker, switch, or disconnector handle. The key stays with the person doing the work.",
+            "A tag on the device: «Do not switch on. People at work» / «No conectar. Trabajan personas».",
+            "Several people means one lock each. Only the person who fitted a lock removes it, and only when their work is finished.",
+            "If the device cannot take a lock, block the drive and stop access to the handle so nobody else can switch it on."
+          ]
+        },
+        {
+          "tag": "Step 3 · Verificar ausencia de tensión",
+          "title": "Prove the installation is dead",
+          "points": [
+            "Use only a sound two-pole voltage detector rated for that voltage. On high voltage, use a detector on an insulating pole and stay in the safe zone.",
+            "Prove the detector on a known live source before the test and again after it. If it stays silent on the live source afterwards, the test is void.",
+            "Test every phase to earth and every phase to every other phase. Test the neutral too: a broken conductor or another circuit can leave it live.",
+            "A single-pole screwdriver tester is not enough to authorise the work."
+          ]
+        },
+        {
+          "tag": "Step 4 · Puesta a tierra y en cortocircuito",
+          "title": "Earthing and short-circuiting",
+          "points": [
+            "Apply the earth on the side from which voltage could appear, as close as possible to the work, and visible from the workplace when that is possible.",
+            "Connection order: earth first (earth network or a temporary electrode), phases second. Removal is the reverse: phases first, earth last.",
+            "On low voltage, if earthing and shorting is not technically possible, Annex II of RD 614/2001 requires other equivalent measures. The procedure sets them, not improvisation.",
+            "Do not touch conductors until absence of voltage is proved. Where the voltage class requires it, apply the portable earth with an insulating pole."
+          ]
+        },
+        {
+          "tag": "Step 5 · Señalización y delimitación",
+          "title": "Fence the zone and cover nearby live parts",
+          "points": [
+            "Cover neighbouring live parts that stay energised: insulating shrouds, screens, and barriers.",
+            "Mark the work zone with safety tape, signs, and a physical barrier so nobody walks in or removes the protection.",
+            "Signs must be readable from every approach. This protection is the last thing removed, after the work is finished."
+          ]
+        }
+      ],
+      "epiTitle": "2 · PPE and tools",
+      "epiSub": "EN 60903 / EN 397 / IEC 60900",
+      "epi": [
+        {
+          "title": "Insulating gloves (EN 60903)",
+          "points": [
+            "Before every use, air-test the seal: roll the cuff, inflate the glove, and squeeze. A hiss, a leak, or a bubble puts it out of service.",
+            "Check both sides: crack, puncture, stickiness, grease or chemical residue, swollen seam, or an overdue inspection.",
+            "Wear leather overgloves on top of the rubber against cuts and punctures. Leather itself does not insulate.",
+            "Keep them dry, do not ball them up, and store them away from tools that can cut them. The class must cover the real working voltage.",
+            "A 230/400 V system: class 00 minimum (up to 500 V AC). On low-voltage boards in Spain, use class 0 (up to 1000 V)."
+          ]
+        },
+        {
+          "title": "Head and face",
+          "points": [
+            "An insulating helmet with no metal parts: EN 397 and, on low voltage, an electrically insulating helmet to EN 50365 class 0 (installations up to 1000 V AC).",
+            "Do not leave metal badges, foil stickers, or metal fittings on the helmet.",
+            "An arc-flash face shield with an arc rating. Dust glasses do not replace it. Wear the shield together with the helmet."
+          ]
+        },
+        {
+          "title": "Clothing and footwear",
+          "points": [
+            "Dielectric boots or shoes with no metal toecap, nails, or metal insole. A wet or punctured sole does not keep its class.",
+            "Flame-resistant, antistatic clothing. Where arc flash is a risk, use an arc-rated set (IEC 61482 / EN ISO 11612 as the reference).",
+            "No synthetic fabric that melts and fuses to the skin.",
+            "Remove rings, chains, a metal watch, bracelets, keys in pockets, and a badge on a metal clip."
+          ]
+        },
+        {
+          "title": "Protection of the workplace",
+          "points": [
+            "An insulating mat of the required class: before work, check that it is dry, with no cracks, punctures, or conductive dirt. A wet mat does not insulate.",
+            "Insulating poles and dielectric fuse pullers only of the voltage class of the job, dry, with a legible mark and no cracks in the coating.",
+            "Do not stand on a metal floor, a panel cover, or wet ground unless a sound insulating means is under your feet."
+          ]
+        },
+        {
+          "title": "VDE / IEC 60900 tools up to 1000 V",
+          "points": [
+            "Hand tools with double insulation. The IEC 60900 mark and the double-triangle symbol must be readable.",
+            "Before work, check the coating along its length: a cut, a burn, or bare metal near the tip puts the tool out of use.",
+            "Do not patch damaged insulation with tape, heat, or by filing the tip. Tape does not restore the 1000 V class."
+          ]
+        }
+      ],
+      "gloveCaption": "EN 60903 glove classes — maximum use voltage",
+      "gloveHead": [
+        "Class",
+        "AC, max.",
+        "DC, max."
+      ],
+      "gloveNote": "The table is maximum use voltage, not the proof-test voltage. The proof voltage is higher and is not permission to work up to that figure. Leather overgloves are not part of the insulating class. Periodic electrical tests follow the manufacturer and the company procedure; the look-over and the air test are done before every use.",
+      "distTitle": "3 · Live work and distances",
+      "distSub": "RD 614/2001, Annex I, Table 1",
+      "live": [
+        "The base rule is dead working under the five golden rules. Only a qualified person enters the danger zone, with a written procedure, the specific tools, and the employer authorisation.",
+        "If you cannot mark the zone precisely and keep people inside it, use the larger distance DPROX-2, not a guess.",
+        "Do not rest the other hand on an earthed metal part while the first hand is near live conductors."
+      ],
+      "bansTitle": "Hard prohibitions",
+      "bans": [
+        "Live work in wet rooms, during a thunderstorm, in poor light, or alone.",
+        "Working with wet or sweaty hands.",
+        "Metal ladders, metal steps, and metal tape measures near bare live parts. Use only a dry fibreglass (dielectric) ladder, and do not rest it on the busbars."
+      ],
+      "distCaption": "Minimum distances to bare live parts",
+      "distHead": [
+        "Un",
+        "DPEL-1",
+        "DPEL-2",
+        "DPROX-1",
+        "DPROX-2"
+      ],
+      "uLe1": "≤ 1 kV",
+      "kv": "kV",
+      "distLegend": "Centimetres from the bare live part when there is no physical barrier that itself prevents contact and arcing (Table 1 of Annex I of RD 614/2001). DPEL is the outer limit of the danger zone: inside it, an unprotected worker is already doing live work. DPEL-1 applies when there is a risk of lightning overvoltage; DPEL-2 when there is not. DPROX is the outer limit of the vicinity zone, from which the danger zone can be entered by accident. DPROX-1 when the work zone can be marked and controlled precisely; DPROX-2 when it cannot. Between rows, calculate the distance by linear interpolation. For low voltage (≤ 1 kV): danger zone 50 cm, vicinity zone 70 cm or 3 m.",
+      "pasTitle": "4 · Help after an electric shock",
+      "pasSub": "PAS protocol — Protect, Alert, Rescue",
+      "sosTitle": "ELECTRIC SHOCK",
+      "sosLead": "Open the circuit first. While the person is still in the circuit, bare hands kill them and you. If the 112 dispatcher gives other instructions, follow those.",
+      "call": "📞 Call 112",
+      "callHint": "Single emergency number in Spain. The call is free.",
+      "pas": [
+        {
+          "title": "Step 1 — PROTECT (Proteger)",
+          "points": [
+            "DO NOT TOUCH the casualty with bare hands, and do not touch the conductor.",
+            "Switch off the isolator or breaker, or pull the plug, first.",
+            "If you cannot switch off, knock the cable clear or pull the person clear with a dry non-conducting object: a wooden stick, a dry board, plastic, or dry clothing. Stand on a dry insulating mat or on dry boards.",
+            "Above 1000 V (a fallen line conductor, a transformer, high-voltage gear) do not come closer than 8–10 metres: step voltage spreads around the point where the fault meets the ground. The radius can be larger. If you are unsure, stay farther away and wait for the utility.",
+            "Leave with a shuffle step: do not lift the soles, and keep the feet together. Do not become the second casualty."
+          ]
+        },
+        {
+          "title": "Step 2 — ALERT (Avisar)",
+          "points": [
+            "Call 112 at once. If you stay with the person, have someone next to you make the call.",
+            "Give the address or a clear landmark. Say electric shock, how many people, whether they respond and breathe, and whether the line may still be live.",
+            "Do not hang up first. Do what the dispatcher says."
+          ]
+        },
+        {
+          "title": "Step 3 — RESCUE (Socorrer)",
+          "points": [
+            "Only after the circuit is safely open. Check response (speak and squeeze the shoulder) and breathing, for no more than 10 seconds.",
+            "If breathing is not normal, start CPR at once. Adult: 30 compressions on the centre of the chest, 5–6 cm deep, at 100–120 per minute, then 2 breaths. Repeat without stopping.",
+            "If you cannot give breaths or you have no face shield, give continuous chest compressions with no breaths until the ambulance arrives or the person breathes normally.",
+            "If an AED is there, switch it on and do only what the voice says. Nobody touches the person while it delivers a shock.",
+            "If the person is breathing but unconscious, use the recovery position. Watch the breathing until medics arrive. Do not give a drink, shake them, or pour water on them."
+          ]
+        },
+        {
+          "title": "Step 4 — Burns and hospital",
+          "points": [
+            "Cover electrical burns with a sterile dry dressing or a clean dry cloth.",
+            "Do not use cream, oil, or toothpaste. Do not burst blisters. Do not pull off clothing that is stuck. Do not put ice on large burns.",
+            "A doctor is mandatory even if the person comes round and says they feel fine: delayed cardiac arrest and hidden injury are real risks. Do not leave them alone."
+          ]
+        }
+      ],
+      "foot": "A field card based on RD 614/2001 (BOE) and the usual adult first-aid protocol. It does not replace training, a first-aid course, or the company written procedure. Distances: Annex I, Table 1. Five rules: Annex II of the same royal decree."
+    }
+  },
+  "rebtRules": [
+    {
+      "code": "Fuente oficial",
+      "title": {
+        "ua": "Джерела та застосування",
+        "es": "Fuentes y ámbito de uso",
+        "en": "Sources and scope of use"
+      },
+      "body": {
+        "ua": "• Основна база: REBT, Real Decreto 842/2002, ITC-BT-18, 19, 20, 25, 27 і 31; UNE-HD 60364 для розрахунку захисту та прокладання.<br>• Програма є довідковим інструментом, а не заміною проєкту, вимірювань або перевірки кваліфікованим електриком.<br>• Перед роботою перевірте чинну редакцію офіційного BOE та вимоги місцевого розповсюджувача.",
+        "es": "• Base: REBT, Real Decreto 842/2002, ITC-BT-18, 19, 20, 25, 27 y 31; UNE-HD 60364 para protección y métodos de instalación.<br>• Esta app es orientativa y no sustituye el proyecto, las mediciones ni la comprobación por electricista cualificado.<br>• Consulta siempre la versión vigente en el BOE y los requisitos de la empresa distribuidora.",
+        "en": "• Base: REBT, Royal Decree 842/2002, ITC-BT-18, 19, 20, 25, 27 and 31; UNE-HD 60364 for protection and installation methods.<br>• This app is informational only and does not replace a project, measurements or review by a qualified electrician.<br>• Always verify the current official BOE edition and distribution company requirements."
+      }
+    },
+    {
+      "code": "ITC-BT-25",
+      "title": {
+        "ua": "Таблиця ліній квартири (C1–C12)",
+        "es": "Circuitos interiores vivienda (C1–C12)",
+        "en": "Residential Circuits Table (C1–C12)"
+      },
+      "body": {
+        "ua": "• C1 (Освітлення): 1.5 мм² | PIA C10 | Гофра Ø16 | макс. 30 точок світла.<br>• C2 (Загальні розетки): 2.5 мм² | PIA C16 | Гофра Ø20 | макс. 20 розеток.<br>• C3 (Плита та духовка): 6 мм² | PIA C25 | Гофра Ø25 | макс. 2 точки.<br>• C4 (Пралка, посудомийка, бойлер): 4 мм² | PIA C20 | Гофра Ø20 (або 3 окремі лінії C4.1/C4.2/C4.3 по 2.5 мм² і C16).<br>• C5 (Розетки ванної та кухні): 2.5 мм² | PIA C16 | Гофра Ø20 | макс. 6 розеток.<br>• C9 (Кондиціонер): 6 мм² | PIA C25 | Гофра Ø25.",
+        "es": "• C1 (Alumbrado): 1,5 mm² | PIA C10 | Tubo Ø16 | máx. 30 puntos.<br>• C2 (Tomas uso general): 2,5 mm² | PIA C16 | Tubo Ø20 | máx. 20 tomas.<br>• C3 (Cocina y horno): 6 mm² | PIA C25 | Tubo Ø25 | máx. 2 tomas.<br>• C4 (Lavadora, lavavajillas, termo): 4 mm² | PIA C20 | Tubo Ø20 (o desdoblado en C4.1/C4.2/C4.3 de 2,5 mm² y C16).<br>• C5 (Baño y cocina): 2,5 mm² | PIA C16 | Tubo Ø20 | máx. 6 tomas.<br>• C9 (Aire acondicionado): 6 mm² | PIA C25 | Tubo Ø25.",
+        "en": "• C1 (Lighting): 1.5 mm² | PIA C10 | Pipe Ø16 | max 30 light points.<br>• C2 (General sockets): 2.5 mm² | PIA C16 | Pipe Ø20 | max 20 sockets.<br>• C3 (Stove & oven): 6 mm² | PIA C25 | Pipe Ø25 | max 2 outlets.<br>• C4 (Washer, dishwasher, heater): 4 mm² | PIA C20 | Pipe Ø20 (or split into 2.5 mm² / C16 each).<br>• C5 (Bath & kitchen sockets): 2.5 mm² | PIA C16 | Pipe Ø20 | max 6 sockets.<br>• C9 (Air conditioning): 6 mm² | PIA C25 | Pipe Ø25."
+      }
+    },
+    {
+      "code": "ITC-BT-19",
+      "title": {
+        "ua": "Кольори проводів та тип кабелю",
+        "es": "Colores de cables y aislamiento",
+        "en": "Wire Color Codes & Insulation"
+      },
+      "body": {
+        "ua": "• Фаза (Fase): Чорний (Negro — основний в 1-фазній мережі), Коричневий (Marrón), Сірий (Gris).<br>• Нуль (Neutro): Виключно Синій (Azul claro).<br>• Земля (Tierra): Жовто-зелений (Amarillo-verde) — обов’язковий у кожній лінії.<br>• Ізоляція: У житлових і громадських будинках Іспанії обов’язковий безгалогенний кабель (Libre de halógenos — H07Z1-K або RZ1-K).",
+        "es": "• Fase: Negro (principal en monofásica), Marrón y Gris.<br>• Neutro: Exclusivamente Azul claro.<br>• Tierra: Amarillo-verde (obligatorio en todos los circuitos, incluso alumbrado).<br>• Aislamiento: Obligatorio cable libre de halógenos (AS) tipo H07Z1-K (bajo tubo) o RZ1-K.",
+        "en": "• Phase: Black (primary in single-phase), Brown, Grey.<br>• Neutral: Strictly Light Blue.<br>• Earth: Yellow-Green (mandatory in every circuit, including lighting).<br>• Insulation: Halogen-free cable (H07Z1-K in conduit or RZ1-K) is mandatory in Spanish homes."
+      }
+    },
+    {
+      "code": "ITC-BT-27",
+      "title": {
+        "ua": "Зони безпеки у ванній кімнаті",
+        "es": "Volúmenes de seguridad en baños",
+        "en": "Bathroom Safety Zones"
+      },
+      "body": {
+        "ua": "• Зона 0 (Всередині ванни/піддону): лише 12V SELV, захист IPX7. Вимикачі й розетки заборонені.<br>• Зона 1 (Над ванною до висоти 2.25 м): захист IPX4 (IPX5 при струменях води). Дозволені лише водонагрівачі та витяжки 12V.<br>• Зона 2 (60 см навколо ванни/душу): захист IPX4. Дозволені світильники класу II, розетки заборонені (крім бритвених з розділовим трансформатором).<br>• Поза зонами (далі 60 см від краю ванни/душу): можна ставити звичайні розетки 230V під захистом ПЗВ 30mA.",
+        "es": "• Volumen 0 (Interior bañera/ducha): solo 12V MBTS, IPX7. Prohibido mecanismos.<br>• Volumen 1 (Sobre bañera hasta 2,25 m): IPX4 (IPX5 con chorros). Solo termos eléctricos.<br>• Volumen 2 (60 cm alrededor de bañera/ducha): IPX4. Luminarias Clase II; prohibido enchufes (salvo toma afeitadora aislada).<br>• Fuera de volúmenes (>60 cm del borde): permitidos enchufes 230V protegidos por diferencial de 30mA.",
+        "en": "• Zone 0 (Inside tub/shower): 12V SELV only, IPX7. No switches or sockets.<br>• Zone 1 (Above tub up to 2.25 m): IPX4 (IPX5 if water jets). Only water heaters allowed.<br>• Zone 2 (60 cm around tub/shower): IPX4. Class II lights only; no standard sockets.<br>• Outside zones (>60 cm from tub/shower edge): Standard 230V sockets allowed via 30mA RCD."
+      }
+    },
+    {
+      "code": "ITC-BT-17 / 18",
+      "title": {
+        "ua": "Вимоги до щитка та заземлення",
+        "es": "Cuadro eléctrico y puesta a tierra",
+        "en": "Panel Board & Earthing Rules"
+      },
+      "body": {
+        "ua": "• Висота щитка (CGMP): від 1.4 м до 2.0 м від рівня підлоги біля вхідних дверей.<br>• Обов’язкові пристрої: IGA (2P) + Захист від імпульсних і постійних перенапруг (PCS) + мінімум один ПЗВ 30mA (макс. 5 ліній PIA на одне ПЗВ).<br>• Опір заземлення: має забезпечувати напругу дотику не вище 24V (у вологих приміщеннях) та 50V (у сухих).",
+        "es": "• Altura del cuadro (CGMP): entre 1,4 m y 2,0 m desde el suelo, junto a la puerta de entrada.<br>• Protecciones obligatorias: IGA omnipolar + Protector contra sobretensiones permanentes y transitorias + Diferencial 30mA (máx. 5 PIA por diferencial).<br>• Puesta a tierra: tensión de contacto máx. 24V en locales húmedos y 50V en secos.",
+        "en": "• Panel height (CGMP): 1.4 m to 2.0 m from floor level near the main entrance.<br>• Mandatory devices: All-pole IGA + Combined Surge Protector (SPD) + 30mA RCD (max 5 PIA breakers per RCD).<br>• Earthing resistance: must limit touch voltage to ≤24V in wet areas and ≤50V in dry areas."
+      }
+    }
+  ],
+  "terms": [
+    {
+      "ua": "Автоматичний вимикач",
+      "es": "Interruptor magnetotérmico (PIA)",
+      "en": "Circuit breaker (MCB)",
+      "info": {
+        "ua": "Захищає кабель від перевантаження та КЗ: C10 (1.5 мм²), C16 (2.5 мм²), C20 (4 мм²), C25 (6 мм²).",
+        "es": "Protege contra sobrecargas y cortocircuitos: C10 (1.5 mm²), C16 (2.5 mm²), C20 (4 mm²), C25 (6 mm²).",
+        "en": "Protects circuits from overload & short circuit: C10 (1.5 mm²), C16 (2.5 mm²), C20 (4 mm²), C25 (6 mm²)."
+      }
+    },
+    {
+      "ua": "ПЗВ (Диференційний вимикач)",
+      "es": "Interruptor diferencial (ID)",
+      "en": "RCD / Residual current device",
+      "info": {
+        "ua": "Захищає людину при витоку струму. Обов’язково 30 mA та струм ≥ IGA (40A). Клас A — для індукції.",
+        "es": "Protege a las personas contra fugas. Obligatorio 30 mA y calibre ≥ IGA (40A). Clase A para inducción.",
+        "en": "Protects people against electric shock. Mandatory 30 mA and rating ≥ IGA (40A). Type A for induction."
+      }
+    },
+    {
+      "ua": "Головний ввідний автомат",
+      "es": "Interruptor general automático (IGA)",
+      "en": "Main circuit breaker",
+      "info": {
+        "ua": "Головний вимикач щитка: 25A (5.75 кВт), 32A (7.36 кВт), 40A (9.2 кВт).",
+        "es": "Corta la corriente de toda la vivienda: 25A (5.75 kW), 32A (7.36 kW), 40A (9.2 kW).",
+        "en": "Main panel switch limiting max power: 25A (5.75 kW), 32A (7.36 kW), 40A (9.2 kW)."
+      }
+    },
+    {
+      "ua": "Реле напруги",
+      "es": "Protector contra sobretensiones (PCS)",
+      "en": "Surge protector (SPD)",
+      "info": {
+        "ua": "Захист від грозових імпульсів (Transitorias) та перенапруги мережі >265V (Permanentes).",
+        "es": "Protege contra rayos (transitorias) y subidas de red >265V (permanentes).",
+        "en": "Protects against lightning (transient) and grid overvoltage >265V (permanent)."
+      }
+    },
+    {
+      "ua": "Електрощиток",
+      "es": "Cuadro eléctrico (CGMP)",
+      "en": "Distribution board",
+      "info": {
+        "ua": "Монтується біля входу на висоті 1.4–2.0 м. Повинен мати 20–30% вільного місця резерву.",
+        "es": "Se instala cerca de la entrada a 1.4–2.0 m de altura. Debe dejar 20–30% de reserva libre.",
+        "en": "Installed near entrance at 1.4–2.0 m height. Must leave 20–30% spare space."
+      }
+    },
+    {
+      "ua": "Гофра (Гофрована труба)",
+      "es": "Tubo corrugado",
+      "en": "Corrugated conduit pipe",
+      "info": {
+        "ua": "Заборонено класти кабель без гофри: Ø16 мм (світло), Ø20 мм (розетки), Ø25–32 мм (плита).",
+        "es": "Prohibido empotrar cable sin tubo: Ø16 mm (luz), Ø20 mm (enchufes), Ø25–32 mm (cocina).",
+        "en": "Embedding cable without pipe is forbidden: Ø16 mm (lights), Ø20 mm (sockets), Ø25–32 mm (stove)."
+      }
+    },
+    {
+      "ua": "Підрозетник",
+      "es": "Caja de mecanismo universal",
+      "en": "Wall mounting box",
+      "info": {
+        "ua": "Глибина 40–45 мм. Помаранчеві/чорні для цегли, сині/зелені з лапками для гіпсокартону (Pladur).",
+        "es": "Profundidad 40–45 mm. Naranjas/negras para obra, azules/verdes con garras para Pladur.",
+        "en": "Depth 40–45 mm. Orange/black for brick, blue/green with clamps for drywall (Pladur)."
+      }
+    },
+    {
+      "ua": "Розподільча коробка",
+      "es": "Caja de registro / empalme",
+      "en": "Junction box",
+      "info": {
+        "ua": "Ставиться на 20–30 см нижче стелі. Кришка завжди має бути доступною (замуровувати заборонено).",
+        "es": "A 20–30 cm del techo. La tapa siempre debe quedar accesible (prohibido taparla).",
+        "en": "20–30 cm below ceiling. Cover must remain accessible (never plaster over it)."
+      }
+    },
+    {
+      "ua": "Клемник",
+      "es": "Regleta de conexión / Clema",
+      "en": "Terminal block / Wago",
+      "info": {
+        "ua": "Усі з’єднання в Іспанії робляться лише клемниками в коробках (скрутки заборонені).",
+        "es": "Todas las uniones deben hacerse con regletas o clemas rápidas (prohibido encintar).",
+        "en": "All splices must use screw terminals or Wago connectors (taped twists forbidden)."
+      }
+    },
+    {
+      "ua": "Заземлення / Нуль / Фаза",
+      "es": "Tierra / Neutro / Fase",
+      "en": "Earth / Neutral / Phase",
+      "info": {
+        "ua": "Земля — жовто-зелений, Нуль — синій, Фаза — чорний, коричневий або сірий. Кабель H07Z1-K.",
+        "es": "Tierra amarillo-verde, Neutro azul, Fase negro/marrón/gris. Cable libre de halógenos H07Z1-K.",
+        "en": "Earth yellow-green, Neutral blue, Phase black/brown/grey. Halogen-free cable H07Z1-K."
+      }
+    },
+    {
+      "ua": "Прохідний / Перехресний вимикач",
+      "es": "Conmutador / Cruzamiento",
+      "en": "2-way / Intermediate switch",
+      "info": {
+        "ua": "Прохідний (3 клеми) — керування з 2 точок; Перехресний (4 клеми) — ставиться між ними для 3+ точок.",
+        "es": "Conmutador (3 bornes) para 2 puntos; Cruzamiento (4 bornes) entre conmutadores para 3+ puntos.",
+        "en": "2-way (3 terminals) for 2 points; Intermediate (4 terminals) between them for 3+ points."
+      }
+    },
+    {
+      "ua": "Сертифікат електрика",
+      "es": "Boletín eléctrico / CIE",
+      "en": "Electrical certificate (CIE)",
+      "info": {
+        "ua": "Офіційний документ від авторизованого електрика для підключення світла або збільшення потужності.",
+        "es": "Certificado oficial de instalador autorizado para dar de alta la luz o subir potencia.",
+        "en": "Official certificate by licensed installer to activate power or increase contracted power."
+      }
+    },
+    {
+      "ua": "Шина гребінчаста",
+      "es": "Peine de conexión",
+      "en": "Busbar comb",
+      "info": {
+        "ua": "Мідна ізольована шина для швидкого з’єднання автоматів у щитку без перемичок із дроту.",
+        "es": "Barra de cobre aislada para puentear magnetotérmicos en el cuadro sin usar cables.",
+        "en": "Insulated copper bar for quick linking of circuit breakers without wire jumpers."
+      }
+    },
+    {
+      "ua": "Наконечники (Гільзи)",
+      "es": "Punteras huecas / Terminales",
+      "en": "Wire ferrules",
+      "info": {
+        "ua": "Обов’язкові в Іспанії при підключенні багатожильного проводу (H07Z1-K) у гвинтові клеми.",
+        "es": "Obligatorias al conectar cable flexible (H07Z1-K) en bornes de tornillo de automáticos.",
+        "en": "Mandatory when connecting stranded wire (H07Z1-K) into breaker screw terminals."
+      }
+    },
+    {
+      "ua": "Силовий кабель (Подвійна ізоляція)",
+      "es": "Manguera eléctrica (RZ1-K)",
+      "en": "Sheathed power cable",
+      "info": {
+        "ua": "Гнучкий безгалогенний кабель (0.6/1 кВ) для вулиці, лотків, бойлерів і вводів у квартиру.",
+        "es": "Cable flexible libre de halógenos (0.6/1 kV) para exterior, bandejas y derivación individual.",
+        "en": "Flexible halogen-free cable (0.6/1 kV) for outdoors, trays and main feeders."
+      }
+    },
+    {
+      "ua": "Розетка побутова (16А)",
+      "es": "Base de enchufe Schuko (16A)",
+      "en": "Schuko wall socket (16A)",
+      "info": {
+        "ua": "Стандартна євророзетка із заземленням. Підключається кабелем 2.5 мм² під автомат C16.",
+        "es": "Toma de corriente estándar con tierra. Se cablea con 2.5 mm² y PIA C16.",
+        "en": "Standard grounded European socket. Wired with 2.5 mm² cable on a C16 breaker."
+      }
+    },
+    {
+      "ua": "Силова розетка для плити (25А)",
+      "es": "Base de enchufe 25A (Cocina)",
+      "en": "25A Stove / Oven socket",
+      "info": {
+        "ua": "Велика триконтактна розетка для індукційної плити та духовки. Кабель 6 мм² під автомат C25.",
+        "es": "Toma grande específica para inducción y horno. Cable de 6 mm² con PIA C25.",
+        "en": "Heavy-duty 3-pin socket for induction stove and oven. Wired with 6 mm² cable on C25."
+      }
+    },
+    {
+      "ua": "Імпульсна кнопка (Дзвінок)",
+      "es": "Pulsador",
+      "en": "Push-button switch",
+      "info": {
+        "ua": "Кнопка без фіксації для дверного дзвінка або сходового реле (telerruptor / minutero).",
+        "es": "Mecanismo sin enclavamiento usado para timbres y automáticos de escalera.",
+        "en": "Momentary switch used for doorbells and staircase impulse relays."
+      }
+    },
+    {
+      "ua": "Протяжка для кабелю (УЗК)",
+      "es": "Guía pasacables",
+      "en": "Fish tape / Cable puller",
+      "info": {
+        "ua": "Гнучкий прут (нейлоновий або сталевий) для протягування проводів усередині гофри.",
+        "es": "Varilla flexible (nylon o acero) con punta guía para pasar cables por dentro del tubo.",
+        "en": "Flexible rod (nylon or steel) with leader tip used to pull wires through conduit pipes."
+      }
+    },
+    {
+      "ua": "Стріпер (Знімач ізоляції)",
+      "es": "Pelacables",
+      "en": "Wire stripper",
+      "info": {
+        "ua": "Інструмент для швидкого зняття ізоляції з проводів 0.5–6 мм² без пошкодження жил.",
+        "es": "Herramienta para retirar el aislamiento de cables de 0.5–6 mm² sin dañar el cobre.",
+        "en": "Tool to strip insulation from 0.5–6 mm² wires without nicking copper strands."
+      }
+    },
+    {
+      "ua": "Штроборіз / Штроби",
+      "es": "Rozadora de pared / Rozas",
+      "en": "Wall chaser / Chases",
+      "info": {
+        "ua": "Інструмент для прорізання канавок у цеглі під гофру. Штроби роблять тільки вертикально або горизонтально.",
+        "es": "Máquina para abrir canales en ladrillo para tubos. Siempre verticales u horizontales.",
+        "en": "Tool for cutting grooves in brick walls for conduit. Always cut vertically or horizontally."
+      }
+    },
+    {
+      "ua": "Мультиметр / Кліщі",
+      "es": "Polímetro / Pinza amperimétrica",
+      "en": "Multimeter / Clamp meter",
+      "info": {
+        "ua": "Прилад для перевірки напруги (230V/400V), продзвонки кабелів та вимірювання струму.",
+        "es": "Instrumento para medir tensión (230V/400V), continuidad y corriente sin cortar el circuito.",
+        "en": "Instrument to measure voltage (230V/400V), wire continuity, and load current."
+      }
+    }
+  ],
+  "LED_UI": {
+    "ua": {
+      "back": "← Назад",
+      "title": "💡 Всі LED і діоди",
+      "calcTitle": "🧮 Калькулятор LED",
+      "lLen": "Довжина стрічки (м):",
+      "lWm": "Потужність стрічки (Вт/м):",
+      "lVolt": "Напруга:",
+      "lCable": "Кабель від блока до стрічки (м):",
+      "lSec": "Переріз кабелю (мм²):",
+      "rTotal": "Загальна потужність:",
+      "rDriver": "Блок живлення (запас 30%):",
+      "rCur": "Струм:",
+      "rDrop": "Падіння напруги в кабелі:",
+      "ok": "✅ Добре: падіння менше 5%",
+      "warn": "⚠️ Падіння понад 5%: візьми товщий кабель, коротший шлях або 24 В",
+      "sections": [
+        [
+          "🔌 LED 230 В — ПРАКТИКА",
+          ""
+        ],
+        [
+          "🔌 LED на 230 В: практика майстра",
+          "• <b>Що ставлять зараз:</b> лампи E27/GU10, панелі й даунлайти з вбудованим драйвером, прожектори, філаментні лампи і <b>стрічка 230 В</b> напряму в мережу без блока.<br>• <b>Стрічка 230 В:</b> ріжеться тільки по мітках, зазвичай кожні <b>0,5–1 м</b>; шматок коротший за мітку не засвітиться. З’єднання — тільки штатні конектори/пайка з ізоляцією, місця різу закривати заглушками з герметиком.<br>• <b>Уся стрічка під 230 В.</b> Силіконова оболонка — не броня: не різати під напругою, не кріпити скобами крізь неї, не класти під натяжну стелю без доступу, у ванну/душ — тільки якщо виробник прямо дозволяє IP і зону.<br>• <b>Мерехтіння:</b> дешева 230 В стрічка часто напівхвильова — мерехтить 50 Гц, очі втомлюються, на відео смуги. Якісна має міст і конденсатор. Перевірка: камера телефона, темні смуги = мерехтить.<br>• <b>Дімер:</b> тільки лампи <b>dimmable</b> і дімер для LED (trailing edge / RC). Звичайний дімер дає гудіння, мерехтіння і смерть драйвера.<br>• <b>Світиться у вимкненому стані:</b> підсвітка вимикача або ємність довгого кабелю. Лікується: прибрати підсвітку, поставити <b>шунт/конденсатор</b> паралельно лампі або лампу з кращим драйвером.<br>• <b>Пусковий струм:</b> багато панелей на одній лінії вибивають автомат — діли на групи, автомат типу C.<br>• <b>Захист:</b> УЗО 30 мА, заземлення металевих корпусів, на вулиці IP65+.<br>• <b>Тепло:</b> драйвер у закритому світильнику перегрівається, ресурс падає в рази.<br>• <b>Ремонт:</b> частіше вмирає драйвер, а не діоди; міняється за струмом мА.<br>• <b>Покупка:</b> люмени, а не вати; CRI ≥ 80, кухня/ванна 90; гарантія і CE."
+        ],
+        [
+          "🧰 LED 230 В: встановлення покроково",
+          "• <b>1. Вимкни автомат</b> і перевір відсутність напруги. Не вір тільки вимикачу на стіні.<br>• <b>2. Познач мітку різу</b> і відміряй довжину до неї.<br>• <b>3. Ріж тільки по мітці</b>, не під напругою.<br>• <b>4. Конектор</b> до упору за мітками, закрити до клацання; пайка — з термоусадкою з клеєм.<br>• <b>5. Кінець стрічки</b> — заглушка і герметик.<br>• <b>6. Кріплення</b> кліпсами/профілем, не скобами крізь стрічку, без гострих згинів.<br>• <b>7. Кабель</b> у трубі/гофрі на вулиці, ввід у коробку знизу.<br>• <b>8. Панелі:</b> драйвер не засипати утеплювачем, металевий корпус на землю.<br>• <b>9. Прожектор:</b> кабель петлею вниз, щоб вода не текла у корпус.<br>• <b>10. Перевірка:</b> сегменти, мерехтіння камерою, нагрів через 15 хв, чи не світиться вимкнена.<br>• <b>Клієнту:</b> стрічка 230 В не ріжеться «трошки коротше» і не ремонтується самостійно."
+        ],
+        [
+          "⚠️ LED 230 В: безпека",
+          "• <b>Це не низька напруга.</b> 12/24 В можна чіпати руками, 230 В стрічку — ні, уся довжина під мережею.<br>• Тільки <b>вимкнений автомат</b> і перевірена відсутність напруги: вимикач може рвати нуль, фаза лишиться.<br>• Не став у <b>душ, ванну, басейн</b>, якщо виробник прямо не дозволяє зону й IP.<br>• Пошкоджена оболонка, тріщини, оголені доріжки — <b>заміна</b>, не ізолента.<br>• З’єднання 230 В не ховати без коробки і доступу.<br>• На рівні рук дітей — тільки у профілі з кришкою.<br>• <b>УЗО 30 мА</b>, заземлення металевих корпусів, вулиця IP65+.<br>• Клієнт просить дешево у мокре місце — запропонуй 24 В з блоком у сухому місці. Ти відповідаєш за роботу."
+        ],
+        [
+          "🛠️ 230 В LED: несправності по симптомах",
+          "• <b>Мерехтить:</b> дешевий драйвер, несумісний дімер, поганий контакт.<br>• <b>Гуде:</b> дімер не для LED.<br>• <b>Половина стрічки темна:</b> обрив у різі/конекторі або згорів сегмент; перевіряй з вимкненим автоматом.<br>• <b>Одна лампа мерехтить:</b> поміняй місцями з сусідньою — симптом за лампою чи на місці.<br>• <b>Вибиває УЗО:</b> волога або пробита ізоляція; відключай ділянки по одній.<br>• <b>Тьмяніє:</b> перегрів або пожовтів силікон.<br>• <b>Після грози не вмикається:</b> драйвер пробило перенапругою; захист у щитку."
+        ],
+        [
+          "1️⃣ НАПРУГА І ЖИВЛЕННЯ",
+          ""
+        ],
+        [
+          "🔢 Усі напруги LED: 3 / 5 / 12 / 24 / 36 / 44 / 48 / 230 В",
+          "• <b>≈3 В</b> — один білий світлодіод сам по собі. Усі інші напруги — це діоди, з’єднані послідовно, плюс драйвер.<br>• <b>5 В</b> — USB, адресні стрічки WS2812, підсвітка ТВ/монітора. Великий струм, короткі ділянки.<br>• <b>12 В</b> — найпоширеніша стрічка, авто, короткі лінії до 5 м.<br>• <b>24 В</b> — довгі стрічки, дім і фасади, рівна яскравість.<br>• <b>36–44 В</b> — панелі й світильники з драйвером постійного струму (мА).<br>• <b>48 В</b> — професійні довгі лінії, мінімальне падіння напруги.<br>• <b>230 В (змінний)</b> — стрічки напряму в мережу без блока, ріжуться тільки великими шматками (0,5–1 м), мерехтять більше і <b>небезпечні</b>: уся стрічка під мережевою напругою, у ванну й дитячу не став, ріж і з’єднуй тільки з вимкненим автоматом.<br>• Формати кристалів: <b>2835</b> — сучасний стандарт, ефективний; <b>5050</b> — старий, часто RGB; <b>5630/5730</b> — потужні; <b>COB</b> — суцільна лінія. Розмір у назві — міліметри: 2835 = 2,8×3,5 мм."
+        ],
+        [
+          "⚖️ Всі види LED: що вибрати і що краще",
+          "• <b>5 В</b> — адресні стрічки, USB, підсвітка ТВ. Плюси: ефекти, безпечно. Мінуси: величезний струм, тільки короткі ділянки. <b>Висновок:</b> тільки для ефектів.<br>• <b>12 В</b> — короткі підсвітки до 5 м, авто, меблі. Плюси: дешево, все є в магазинах. Мінуси: струм великий, кінець тьмяніє, кабель товщий. <b>Висновок:</b> кухня під шафами, ніші, короткі лінії.<br>• <b>24 В</b> — довгі стрічки, кімнати, фасади. Плюси: струм удвічі менший, рівна яскравість, тонший кабель. Мінуси: блок трохи дорожчий. <b>Висновок: найкращий вибір для дому</b> у більшості робіт.<br>• <b>36–44 В панелі</b> — стеля, офіс, гараж. Плюси: рівне світло, готовий світильник. Мінуси: драйвер свій, ремонт складніший. <b>Висновок:</b> коли треба панель, а не стрічка.<br>• <b>48 В</b> — дуже довгі лінії, склади, фасади. Плюси: мінімальне падіння. Мінуси: мало в роздробі, дорожче. <b>Висновок:</b> професійні довгі траси.<br>• <b>230 В стрічка</b> — без блока, швидко. Плюси: немає блока, довгі лінії. Мінуси: небезпечна, ріжеться великими шматками, мерехтить дешева, не у вологі зони. <b>Висновок:</b> тільки коли клієнт наполягає і місце сухе та недоступне рукам; для дому безпечніше 24 В.<br>• <b>230 В лампи/панелі</b> — звичайне світло. Плюси: просто замінити. Мінуси: драйвер гріється в плафоні, дімер тільки LED-тип. <b>Висновок:</b> стандарт для люстр і спотів.<br>• <b>COB стрічка</b> проти SMD: COB — суцільна лінія без точок, краще для видимих місць; SMD — дешевше, для прихованої підсвітки точок не видно.<br>• <b>Правило майстра:</b> дім = 24 В стрічка; коротка підсвітка = 12 В; панель = 36–44 В драйвер; 230 В стрічка = останній варіант."
+        ],
+        [
+          "📘 LED і REBT: правила Іспанії",
+          "• Окремої інструкції тільки про LED у REBT немає: діють загальні правила освітлення, дуже низької безпечної напруги MBTS і мокрих приміщень.<br>• <b>Ванна, ITC-BT-27:</b> об’єм 0 (у ванні/душі) — тільки MBTS до 30 В постійного струму, IPX7; об’єм 1 (над ванною до 2,25 м) — тільки MBTS до 30 В DC, IPX4, блок поза об’ємами 0–2; об’єм 2 (0,6 м навколо) — світильники 230 В можна з УЗО 30 мА, IPX4; об’єм 3 — звичайні правила з УЗО 30 мА. Тобто стрічка 12/24 В у душі допустима, 48 В і 230 В — ні.<br>• <b>Басейн, ITC-BT-31:</b> у воді й до 2 м від краю — тільки MBTS 12 В AC / 30 В DC, IPX8 у воді, блок поза зонами.<br>• <b>Падіння напруги, ITC-BT-19:</b> для освітлення в житлі максимум 3% від початку внутрішньої установки.<br>• <b>Захист:</b> лінія освітлення C1, автомат 10 А, кабель 1,5 мм², УЗО 30 мА; металеві корпуси на землю, якщо клас I.<br>• <b>Зовні:</b> IP65+, кабель для вулиці, з’єднання у коробках IP65."
+        ],
+        [
+          "🧩 З чого складається LED-система",
+          "• <b>Блок живлення</b> 230 В → 12/24/48 В постійного струму.<br>• <b>Стрічка</b> — діоди і резистори на гнучкій платі; щільність 30/60/120/240 діодів на метр або COB: більше діодів — яскравіше і рівніше, але більше ват і тепла.<br>• <b>Профіль алюмінієвий</b> відводить тепло; стрічка понад <b>10–14 Вт/м обов’язково у профіль</b>, інакше деградує і тьмяніє. Матовий розсіювач прибирає точки.<br>• <b>Контролер/дімер</b> між блоком і стрічкою; для довгих RGB — підсилювач сигналу, щоб усі ділянки міняли колір синхронно.<br>• <b>Паралельне підключення:</b> лінія довша за 5 м (12 В) — не припаювати другу котушку в кінець першої; від блока окремий товстий кабель до початку кожного 5-метрового відрізка.<br>• <b>IP від місця:</b> суха кімната IP20; ванна, кухня біля мийки, вулиця IP65–IP68 у силіконі.<br>• <b>Крок різу:</b> 5 В кожен діод ~1–1,6 см; 12 В кожні 3 діоди ~2,5–5 см; 24 В кожні 6–7 діодів ~5–10 см. Макс. одним шматком: 5 В до 2–3 м, 12 В до 5 м, 24 В до 10 м."
+        ],
+        [
+          "🔌 Який блок для якої довжини",
+          "• <b>Логіка одна:</b> довжина × Вт/м = вати стрічки; блок = вати × 1,3 запасу; бери найближчий стандартний розмір угору: 30 / 60 / 100 / 150 / 200 / 250 / 300 W.<br>• <b>Приклади 14,4 Вт/м:</b> 2 м = 29 W → блок 60 W; 5 м = 72 W → блок 100 W; 10 м = 144 W → блок 200 W.<br>• <b>Приклади 9,6 Вт/м:</b> 5 м = 48 W → блок 60 W; 10 м = 96 W → блок 150 W.<br>• <b>Напруга блока = напруга стрічки точно:</b> 12 до 12, 24 до 24. Довша лінія — вища напруга: до 5 м можна 12 В, далі 24 В, дуже довга 48 В.<br>• <b>Струм:</b> вати ÷ вольти. Великий струм = товщий кабель і блок ближче.<br>• <b>Довга стрічка:</b> живлення з двох кінців або поділ по 5 м, кожна ділянка своїм кабелем від блока.<br>• <b>230 В</b> блока не має, але небезпечна. <b>Панель 36–44 В:</b> драйвер за струмом мА, не за ватами."
+        ],
+        [
+          "🔎 Як взнати напругу стрічки",
+          "• <b>1. Напис на самій стрічці:</b> на доріжці біля міток різу майже завжди надруковано <b>12V / 24V</b> і +/−. Дивись під лупою телефона.<br>• <b>2. Рахуй діоди між мітками різу:</b> <b>3 діоди</b> в одному сегменті = <b>12 В</b>; <b>6 діодів</b> = <b>24 В</b>; 1 діод/адресна = 5 В. Це найнадійніший спосіб без напису.<br>• <b>3. Відстань між мітками:</b> 12 В ріжеться кожні ~5 см, 24 В — кожні ~10 см (для звичайної щільності).<br>• <b>4. Резистори:</b> на 12 В сегменті один резистор на 3 діоди; код на ньому (напр. 151 = 150 Ом) теж підказує, але рахувати діоди простіше.<br>• <b>5. Блок/драйвер, що був із нею:</b> напис OUTPUT 12V/24V — це і є напруга стрічки.<br>• <b>6. Виміряти:</b> якщо стрічка ще підключена і світиться — мультиметр DC на її вході +/− покаже напругу. Без живлення мультиметр напругу стрічки не покаже.<br>• <b>230 В впізнати:</b> товста силіконова оболонка, мітки різу далеко (0,5–1 м), мережевий шнур/конектор, немає блока. Такій стрічці 12/24 В блок не потрібен і шкідливий.<br>• <b>Не вгадуй підключенням:</b> 24 В на 12 В стрічку спалить її за секунди; 12 В на 24 В стрічку — просто тьмяно світитиме, це безпечна перевірка, якщо сумніваєшся між цими двома."
+        ],
+        [
+          "⚡ 12 В чи 24 В — що вибрати",
+          "• <b>12 В</b>: короткі ділянки до 5 м, авто, невеликі підсвітки. Струм більший, кабель потрібен товщий.<br>• <b>24 В</b>: довгі стрічки, кімнати, фасади. Струм удвічі менший, падіння напруги менше, кінець стрічки світить рівніше.<br>• Напруга стрічки і блока мають <b>збігатися точно</b>: стрічка 12 В від блока 24 В згорить одразу.<br>• Полярність: <b>+ до +, − до −</b>. Переплутана полярність зазвичай не палить стрічку, вона просто не світить — але перевіряй до вмикання."
+        ],
+        [
+          "🔌 Блок живлення (драйвер)",
+          "• Рахуй: довжина (м) × Вт/м = загальні вати. Блок бери із <b>запасом 20–30%</b>: стрічка 60 Вт → блок 75–100 Вт.<br>• Блок на межі гріється, шумить і швидко вмирає.<br>• Два типи: <b>постійна напруга (CV, 12/24 В)</b> — для стрічок; <b>постійний струм (CC, мА)</b> — для окремих LED-модулів і світильників. Не плутай!<br>• Блок став у провітрюване місце, не закривай утеплювачем. Для вулиці й ванної — герметичний IP65/IP67.<br>• Вхід блока — <b>230 В</b>: це звичайна небезпечна напруга, вимикай автомат перед підключенням."
+        ],
+        [
+          "📏 Падіння напруги: чому кінець слабший",
+          "• На низькій напрузі навіть 1 В втрати — це багато: 12 В − 1 В = стрічка помітно тьмяніє і жовтіє.<br>• Причини: довгий тонкий кабель, довга стрічка одним шматком.<br>• Рішення: <b>24 В замість 12 В</b>, товщий кабель, блок ближче до стрічки.<br>• Довгу стрічку живи <b>з двох кінців</b> або з середини (паралельне підключення), а не одну за одною понад 5 м.<br>• Орієнтир перерізу: до 3 м і 60 Вт — 0,75 мм²; 5 м / 100 Вт — 1,5 мм²; далі або потужніше — 2,5 мм². Точніше — калькулятор вище."
+        ],
+        [
+          "2️⃣ СТРІЧКА І СВІТЛО",
+          ""
+        ],
+        [
+          "🎞️ Види стрічок",
+          "• <b>Звичайна (SMD)</b>: окремі точки світла, найдешевша.<br>• <b>COB</b>: суцільна світлова лінія без точок, гарно для профілю й меблів.<br>• <b>RGB</b>: кольори, білий виходить змішуванням — не чистий.<br>• <b>RGBW / RGB+CCT</b>: колір + справжній білий, найкраще для дому.<br>• <b>Адресна (WS2812, SK6812)</b>: кожен діод окремо, ефекти; 5 В, потрібен контролер і точний розрахунок струму.<br>• Щільність: 60 LED/м — підсвітка, 120–240 LED/м — основне світло без точок."
+        ],
+        [
+          "🌡️ Колір світла (кельвіни)",
+          "• <b>2700K</b> — тепле, як лампа розжарювання: спальня, вітальня.<br>• <b>3000K</b> — тепле нейтральне: кухня, ванна, більшість дому.<br>• <b>4000K</b> — нейтральне біле: робочі зони, гараж, офіс.<br>• <b>6000K+</b> — холодне: склад, вулиця; вдома виглядає лікарняно.<br>• <b>CRI (Ra) 90+</b> — кольори природні; важливо на кухні, біля дзеркала, у магазині. Дешева стрічка CRI 70 робить їжу й обличчя сірими."
+        ],
+        [
+          "🛡️ Захист IP і профіль",
+          "• <b>IP20</b> — тільки сухі кімнати.<br>• <b>IP65</b> — кухня, ванна поза прямим струменем, захист від бризок.<br>• <b>IP67/IP68</b> — вулиця, душ, басейн, пряма вода.<br>• <b>Алюмінієвий профіль</b> — не тільки краса: він відводить тепло. Без профілю потужна стрічка (понад 10 Вт/м) перегрівається, жовтіє і втрачає яскравість за місяці.<br>• Розсіювач (матовий) прибирає точки, але забирає ~20% світла."
+        ],
+        [
+          "✂️ Різання і з’єднання",
+          "• Ріж тільки по <b>позначених лініях</b> (ножиці / мідні площадки), зазвичай кожні 5–10 см.<br>• З’єднувачі без пайки — швидко, але з часом контакт слабшає. Для надійності — <b>пайка</b> і термоусадка.<br>• IP65-стрічку після різу герметизуй силіконом/ковпачком, інакше волога зайде всередину.<br>• Клей стрічки слабкий: на стелі й профілі фіксуй кліпсами або клеєм для профілю, знежир поверхню."
+        ],
+        [
+          "3️⃣ КЕРУВАННЯ",
+          ""
+        ],
+        [
+          "🎛️ Дімери і керування",
+          "• LED на 230 В димується не кожним дімером: потрібен дімер <b>для LED (trailing edge)</b> і лампа з позначкою «dimmable».<br>• Стрічку димують <b>після блока</b> (PWM-дімер 12/24 В) або блоком із входом 0–10 В / DALI.<br>• <b>DALI</b> — професійна система: кожен світильник окремо, сцени, офіси й великі будинки.<br>• RGB/RGBW — контролер + пульт або Wi-Fi/Zigbee (розумний дім).<br>• Мерехтіння при димуванні: несумісний дімер, дешевий блок або занадто мале навантаження дімера."
+        ],
+        [
+          "4️⃣ ПРАКТИКА І НЕСПРАВНОСТІ",
+          ""
+        ],
+        [
+          "🔍 Діагностика: що не так",
+          "• <b>Не світить зовсім</b>: полярність, напруга блока, чи є 230 В на вході, запобіжник блока.<br>• <b>Кінець тьмяніший</b>: падіння напруги — живи з двох кінців або 24 В.<br>• <b>Мерехтить</b>: блок слабкий/дешевий, дімер несумісний, поганий контакт.<br>• <b>Одна ділянка мертва</b>: перегорів сегмент або тріщина доріжки після згину.<br>• <b>Гріється і жовтіє</b>: немає профілю, блок без запасу, закрите місце без повітря.<br>• <b>Світиться слабко у вимкненому стані</b>: витік через дімер/підсвітку вимикача — допомагає конденсатор/резистор або вимикач без підсвітки."
+        ],
+        [
+          "🔋 LED на 36 / 44 / 48 В",
+          "• Так, є. Найчастіше <b>44 В</b> бачиш не на стрічці, а на <b>драйвері панелі/світильника</b>: напис типу «30–44 В, 300 мА» — це діапазон виходу драйвера постійного струму.<br>• Усередині панелі діоди з’єднані <b>послідовно</b>: напруги додаються. Один білий LED ≈ 3 В, 12 штук поспіль ≈ 36 В, 15 штук ≈ 45 В. Тому драйвер сам піднімає напругу стільки, скільки треба, і тримає <b>струм (мА)</b> сталим.<br>• Такий світильник живиться <b>тільки своїм драйвером CC</b> з тим самим струмом (300 / 350 / 700 мА). Блок 12/24 В сюди не підійде, а напряму в 230 В — згорить.<br>• <b>Стрічки 48 В</b> теж є (професійні, довгі лінії): струм ще менший, падіння напруги мінімальне, але блок і стрічка мають бути саме 48 В.<br>• 36–48 В усе ще низька напруга (SELV до 60 В DC), але струм і нагрів контактів ніхто не скасовував: кабель і з’єднання — за струмом.<br>• Заміна драйвера: дивись <b>струм мА і діапазон вольт</b> на старому, новий має покривати обидва."
+        ],
+        [
+          "5️⃣ ДІОДИ",
+          ""
+        ],
+        [
+          "🔺 Діоди: що це і які бувають",
+          "• Діод пропускає струм <b>тільки в один бік</b>: анод (+) → катод (−). Смужка на корпусі — катод.<br>• <b>LED (світлодіод)</b>: світить, коли струм іде правильно; потрібен обмежувач струму (резистор або драйвер), напряму до напруги не підключай.<br>• <b>Випрямний діод</b>: перетворює змінний струм на постійний (мости в блоках живлення).<br>• <b>Стабілітрон (Zener)</b>: тримає стабільну напругу, захист і опорна напруга.<br>• <b>Діод Шотткі</b>: мале падіння напруги, швидкий; захист від переплутаної полярності.<br>• <b>Фотодіод</b>: навпаки — світло перетворює на струм (датчики, пульти).<br>• <b>TVS-діод</b>: захист від стрибків напруги."
+        ],
+        [
+          "🧪 Перевірка діода мультиметром",
+          "• Режим <b>діода (⏵|)</b> на мультиметрі: червоний щуп на анод, чорний на катод — покаже падіння ~0,5–0,7 В (кремній), ~0,2–0,3 В (Шотткі), LED може слабко засвітитися (1,8–3 В).<br>• Навпаки щупи — <b>OL / нескінченність</b>: діод цілий.<br>• Показує ~0 в обидва боки — <b>пробитий (коротке)</b>. OL в обидва боки — <b>обрив</b>.<br>• Перевіряй діод <b>випаяним або з піднятою ніжкою</b>, інакше схема навколо спотворить вимір."
+        ],
+        [
+          "🦺 Безпека з LED",
+          "• 12/24 В безпечні для дотику, але <b>великий струм</b> гріє тонкий кабель і погані контакти — пожежна небезпека.<br>• Вхід блока 230 В: вимикай автомат, перевіряй відсутність напруги.<br>• Не став блок у закриту нішу без повітря і не накривай його.<br>• У ванній: блок і з’єднання — поза зонами 0/1, стрічка IP65+, живлення тільки через блок (SELV), ніколи 230 В біля води.<br>• Запобіжник на виході блока для великих установок — дешевий захист кабелю."
+        ]
+      ]
+    },
+    "es": {
+      "back": "← Volver",
+      "title": "💡 Todos los LED y diodos",
+      "calcTitle": "🧮 Calculadora LED",
+      "lLen": "Longitud de la tira (m):",
+      "lWm": "Potencia de la tira (W/m):",
+      "lVolt": "Tensión:",
+      "lCable": "Cable de la fuente a la tira (m):",
+      "lSec": "Sección del cable (mm²):",
+      "rTotal": "Potencia total:",
+      "rDriver": "Fuente (margen 30%):",
+      "rCur": "Corriente:",
+      "rDrop": "Caída de tensión en el cable:",
+      "ok": "✅ Bien: caída menor del 5%",
+      "warn": "⚠️ Caída mayor del 5%: cable más grueso, recorrido más corto o 24 V",
+      "sections": [
+        [
+          "🔌 LED 230 V — PRÁCTICA",
+          ""
+        ],
+        [
+          "🔌 LED 230 V: práctica",
+          "• Lámparas E27/GU10, paneles con driver integrado, proyectores y <b>tira 230 V</b> directa a red.<br>• Se corta solo por las marcas (0,5–1 m); <b>toda la tira está a 230 V</b>: no cortar con tensión, sellar cortes.<br>• <b>Parpadeo:</b> tira barata de media onda; comprueba con la cámara.<br>• <b>Regulador:</b> solo dimmable y regulador LED trailing edge.<br>• <b>Brilla apagada:</b> piloto del interruptor; shunt/condensador en paralelo.<br>• Muchos drivers: reparte en grupos, tipo C, diferencial 30 mA, tierra en carcasas."
+        ],
+        [
+          "🧰 LED 230 V: instalación y seguridad",
+          "• <b>Desconecta el magnetotérmico</b> y comprueba ausencia de tensión.<br>• Corta por la marca, conector al fondo, tapa con sellador, clips sin grapas.<br>• <b>No es baja tensión:</b> nada de ducha/baño/piscina salvo permiso del fabricante para zona e IP.<br>• Conexiones en caja accesible, diferencial 30 mA, exterior IP65+.<br>• Al terminar: segmentos, parpadeo con cámara, calor a los 15 min."
+        ],
+        [
+          "1️⃣ TENSIÓN Y ALIMENTACIÓN",
+          ""
+        ],
+        [
+          "🔢 Todas las tensiones LED",
+          "• <b>≈3 V</b> un LED blanco solo · <b>5 V</b> USB y direccionables · <b>12 V</b> tira común · <b>24 V</b> tiras largas · <b>36–44 V</b> paneles con driver CC · <b>48 V</b> líneas profesionales · <b>230 V AC</b> tira directa a red: sin fuente, pero <b>peligrosa</b>, toda la tira está a tensión de red.<br>• Formatos: <b>2835</b> estándar actual, <b>5050</b> antiguo/RGB, <b>COB</b> línea continua."
+        ],
+        [
+          "⚖️ Todos los tipos LED: qué elegir",
+          "• <b>5 V</b> efectos/USB, tramos cortos. <b>12 V</b> tiras cortas hasta 5 m, barato. <b>24 V</b> tiras largas: <b>la mejor opción para casa</b>. <b>36–44 V</b> paneles con driver. <b>48 V</b> líneas profesionales largas. <b>Tira 230 V</b> sin fuente pero peligrosa, último recurso. <b>Lámparas 230 V</b> estándar. COB línea continua frente a SMD más barato."
+        ],
+        [
+          "🔎 Cómo saber la tensión de la tira",
+          "• <b>Impreso en la tira:</b> junto a las marcas suele poner 12V/24V y +/−.<br>• <b>Cuenta LED entre marcas:</b> 3 LED = 12 V, 6 LED = 24 V, 1 = 5 V.<br>• Marcas cada ~5 cm = 12 V; cada ~10 cm = 24 V.<br>• La fuente que la alimentaba lo dice: OUTPUT 12V/24V. Con tensión, mide DC en la entrada.<br>• <b>230 V:</b> funda gruesa de silicona, marcas a 0,5–1 m, cable de red, sin fuente.<br>• No pruebes a ciegas: 24 V sobre tira de 12 V la quema; 12 V sobre 24 V solo luce débil."
+        ],
+        [
+          "⚡ 12 V o 24 V",
+          "• <b>12 V</b>: tramos cortos hasta 5 m. Más corriente, cable más grueso.<br>• <b>24 V</b>: tiras largas; mitad de corriente y menos caída, el final luce igual.<br>• La tensión de la tira y de la fuente deben <b>coincidir exactamente</b>.<br>• Polaridad: <b>+ con +, − con −</b>."
+        ],
+        [
+          "🔌 Fuente de alimentación (driver)",
+          "• Metros × W/m = vatios totales. Fuente con <b>margen del 20–30%</b>.<br>• <b>Tensión constante (CV 12/24 V)</b> para tiras; <b>corriente constante (CC, mA)</b> para módulos. ¡No confundir!<br>• Lugar ventilado; exterior/baño: IP65/IP67.<br>• La entrada es <b>230 V</b>: desconecta el automático antes de conectar."
+        ],
+        [
+          "📏 Caída de tensión",
+          "• En baja tensión perder 1 V se nota mucho: el final luce débil y amarillento.<br>• Solución: <b>24 V</b>, cable más grueso, fuente cerca, alimentar <b>por los dos extremos</b>.<br>• No encadenes más de 5 m en serie."
+        ],
+        [
+          "2️⃣ TIRA Y LUZ",
+          ""
+        ],
+        [
+          "🎞️ Tipos de tira",
+          "• <b>SMD</b> puntos visibles · <b>COB</b> línea continua · <b>RGB</b> colores · <b>RGBW</b> color + blanco real · <b>Direccionable</b> (WS2812) efectos, 5 V.<br>• 60 LED/m decoración; 120–240 LED/m luz principal."
+        ],
+        [
+          "🌡️ Temperatura de color",
+          "• <b>2700K</b> cálido dormitorio · <b>3000K</b> casa · <b>4000K</b> trabajo/garaje · <b>6000K</b> frío exterior.<br>• <b>CRI 90+</b>: colores naturales (cocina, espejo)."
+        ],
+        [
+          "🛡️ IP y perfil",
+          "• <b>IP20</b> seco · <b>IP65</b> cocina/baño · <b>IP67/68</b> exterior y agua directa.<br>• El <b>perfil de aluminio</b> disipa el calor: sin él la tira potente se degrada."
+        ],
+        [
+          "✂️ Corte y conexión",
+          "• Corta solo por las <b>marcas</b>. Conectores rápidos, pero la <b>soldadura</b> es más fiable.<br>• Sella el corte de la tira IP65. Desengrasa antes de pegar."
+        ],
+        [
+          "3️⃣ CONTROL",
+          ""
+        ],
+        [
+          "🎛️ Regulación y control",
+          "• LED 230 V: regulador <b>para LED (trailing edge)</b> y lámpara «dimmable».<br>• Tira: regulador PWM tras la fuente, 0–10 V o <b>DALI</b> profesional.<br>• RGB/RGBW: controlador, mando, Wi-Fi/Zigbee."
+        ],
+        [
+          "4️⃣ PRÁCTICA Y AVERÍAS",
+          ""
+        ],
+        [
+          "🔍 Diagnóstico",
+          "• <b>No luce</b>: polaridad, tensión, 230 V en la entrada.<br>• <b>Final débil</b>: caída de tensión.<br>• <b>Parpadea</b>: fuente floja o regulador incompatible.<br>• <b>Tramo muerto</b>: segmento quemado o pista rota.<br>• <b>Se calienta</b>: sin perfil o fuente sin margen."
+        ],
+        [
+          "🔋 LED de 36 / 44 / 48 V",
+          "• Sí. Lo habitual es ver <b>44 V</b> en el <b>driver de un panel</b>: «30–44 V, 300 mA» es el rango de salida de corriente constante.<br>• Dentro, los LED van <b>en serie</b> y las tensiones se suman (≈3 V por LED blanco). El driver ajusta la tensión y mantiene la <b>corriente (mA)</b>.<br>• Ese panel solo funciona con su driver CC de la misma corriente. También hay <b>tiras de 48 V</b> profesionales para líneas largas.<br>• Al cambiar el driver mira <b>mA y rango de voltios</b>: el nuevo debe cubrir ambos."
+        ],
+        [
+          "5️⃣ DIODOS",
+          ""
+        ],
+        [
+          "🔺 Diodos: tipos",
+          "• El diodo deja pasar corriente <b>en un solo sentido</b>: ánodo (+) → cátodo (−, la raya).<br>• <b>LED</b> luz · <b>rectificador</b> AC→DC · <b>Zener</b> tensión estable · <b>Schottky</b> caída baja · <b>fotodiodo</b> luz→corriente · <b>TVS</b> protección contra picos."
+        ],
+        [
+          "🧪 Comprobar con el multímetro",
+          "• Modo <b>diodo</b>: rojo al ánodo, negro al cátodo → 0,5–0,7 V (silicio), LED puede lucir débil.<br>• Al revés → <b>OL</b>: correcto. ~0 en ambos sentidos: <b>cortocircuito</b>. OL en ambos: <b>abierto</b>."
+        ],
+        [
+          "🦺 Seguridad",
+          "• 12/24 V no da calambre, pero la <b>corriente alta</b> calienta cables finos.<br>• Entrada 230 V: desconecta y comprueba ausencia de tensión.<br>• Baño: fuente fuera de zonas 0/1, tira IP65+, solo SELV cerca del agua."
+        ]
+      ]
+    },
+    "en": {
+      "back": "← Back",
+      "title": "💡 All LED & Diodes",
+      "calcTitle": "🧮 LED Calculator",
+      "lLen": "Strip length (m):",
+      "lWm": "Strip power (W/m):",
+      "lVolt": "Voltage:",
+      "lCable": "Cable from driver to strip (m):",
+      "lSec": "Cable size (mm²):",
+      "rTotal": "Total power:",
+      "rDriver": "Driver (30% headroom):",
+      "rCur": "Current:",
+      "rDrop": "Voltage drop in cable:",
+      "ok": "✅ Good: drop under 5%",
+      "warn": "⚠️ Drop over 5%: thicker cable, shorter run or 24 V",
+      "sections": [
+        [
+          "🔌 230 V LED — PRACTICE",
+          ""
+        ],
+        [
+          "🔌 230 V LED: practice",
+          "• E27/GU10 lamps, panels with built-in driver, floodlights and <b>230 V strip</b> direct to mains.<br>• Cuts only at marks (0.5–1 m); <b>whole strip at 230 V</b>: never cut live, seal ends.<br>• <b>Flicker:</b> cheap half-wave strip; check with phone camera.<br>• <b>Dimmer:</b> dimmable only, LED trailing-edge.<br>• <b>Glows when off:</b> switch pilot; shunt capacitor across lamp.<br>• Many drivers: split groups, type C, 30 mA RCD, earthed housings."
+        ],
+        [
+          "🧰 230 V LED: installation & safety",
+          "• <b>Switch off the breaker</b> and prove dead.<br>• Cut at marks, connector fully home, seal end, clips not staples.<br>• <b>Not low voltage:</b> no shower/bath/pool unless maker allows zone and IP.<br>• Accessible joints in a box, 30 mA RCD, IP65+ outdoors.<br>• Finish: segments, flicker check, heat after 15 min."
+        ],
+        [
+          "1️⃣ VOLTAGE & POWER",
+          ""
+        ],
+        [
+          "🔢 All LED voltages",
+          "• <b>≈3 V</b> single white LED · <b>5 V</b> USB/addressable · <b>12 V</b> common strip · <b>24 V</b> long strips · <b>36–44 V</b> CC-driver panels · <b>48 V</b> professional runs · <b>230 V AC</b> mains strip: no driver but <b>dangerous</b>, whole strip at mains voltage.<br>• Formats: <b>2835</b> current standard, <b>5050</b> older/RGB, <b>COB</b> continuous line."
+        ],
+        [
+          "⚖️ All LED types: what to choose",
+          "• <b>5 V</b> effects/USB, short runs. <b>12 V</b> short strips to 5 m, cheap. <b>24 V</b> long strips: <b>best for homes</b>. <b>36–44 V</b> driver panels. <b>48 V</b> long professional runs. <b>230 V strip</b> no driver but dangerous, last resort. <b>230 V lamps</b> standard. COB continuous line vs cheaper SMD."
+        ],
+        [
+          "🔎 How to tell strip voltage",
+          "• <b>Printed on the strip:</b> 12V/24V and +/− near cut marks.<br>• <b>Count LEDs between marks:</b> 3 = 12 V, 6 = 24 V, 1 = 5 V.<br>• Marks every ~5 cm = 12 V; ~10 cm = 24 V.<br>• Its power supply label says OUTPUT 12V/24V; measure DC at input while lit.<br>• <b>230 V:</b> thick silicone sleeve, marks 0.5–1 m apart, mains lead, no driver.<br>• Never guess by plugging in: 24 V on a 12 V strip burns it; 12 V on 24 V just glows dim."
+        ],
+        [
+          "⚡ 12 V or 24 V",
+          "• <b>12 V</b>: short runs up to 5 m, higher current, thicker cable.<br>• <b>24 V</b>: long strips, half the current, less drop, even brightness.<br>• Strip and driver voltage must <b>match exactly</b>. Polarity: <b>+ to +, − to −</b>."
+        ],
+        [
+          "🔌 Power supply (driver)",
+          "• Metres × W/m = total watts. Add <b>20–30% headroom</b>.<br>• <b>Constant voltage (CV)</b> for strips; <b>constant current (CC)</b> for modules. Do not mix!<br>• Ventilated place; IP65/IP67 outdoors. Input is <b>230 V</b> — switch off first."
+        ],
+        [
+          "📏 Voltage drop",
+          "• Losing 1 V at low voltage is very visible: dim, yellow end.<br>• Fix: <b>24 V</b>, thicker cable, driver closer, feed <b>both ends</b>. Never chain over 5 m."
+        ],
+        [
+          "2️⃣ STRIP & LIGHT",
+          ""
+        ],
+        [
+          "🎞️ Strip types",
+          "• <b>SMD</b> visible dots · <b>COB</b> continuous line · <b>RGB</b> colours · <b>RGBW</b> colour + true white · <b>Addressable</b> WS2812 effects, 5 V."
+        ],
+        [
+          "🌡️ Colour temperature",
+          "• <b>2700K</b> bedroom · <b>3000K</b> home · <b>4000K</b> work · <b>6000K</b> cold/outdoor. <b>CRI 90+</b> natural colours."
+        ],
+        [
+          "🛡️ IP rating & profile",
+          "• <b>IP20</b> dry · <b>IP65</b> kitchen/bathroom · <b>IP67/68</b> outdoors/water.<br>• <b>Aluminium profile</b> removes heat; without it a strong strip degrades fast."
+        ],
+        [
+          "✂️ Cutting & joining",
+          "• Cut only on the <b>marks</b>. Soldering beats clip connectors long-term. Seal IP65 cuts."
+        ],
+        [
+          "3️⃣ CONTROL",
+          ""
+        ],
+        [
+          "🎛️ Dimming & control",
+          "• 230 V LED needs an <b>LED (trailing-edge) dimmer</b> and dimmable lamp.<br>• Strips: PWM dimmer after driver, 0–10 V or <b>DALI</b>. RGB: controller / Wi-Fi / Zigbee."
+        ],
+        [
+          "4️⃣ PRACTICE & FAULTS",
+          ""
+        ],
+        [
+          "🔍 Troubleshooting",
+          "• <b>Dead</b>: polarity, voltage, 230 V input. <b>Dim end</b>: voltage drop. <b>Flicker</b>: weak driver or wrong dimmer. <b>Dead section</b>: burnt segment. <b>Hot</b>: no profile / no headroom."
+        ],
+        [
+          "🔋 36 / 44 / 48 V LED",
+          "• Yes. <b>44 V</b> is usually seen on a <b>panel driver</b>: «30–44 V, 300 mA» is its constant-current output range.<br>• LEDs inside are <b>in series</b>, voltages add up (≈3 V per white LED); the driver sets voltage and holds <b>current (mA)</b>.<br>• Such a panel needs its own CC driver of the same current. Professional <b>48 V strips</b> also exist for long runs."
+        ],
+        [
+          "5️⃣ DIODES",
+          ""
+        ],
+        [
+          "🔺 Diode types",
+          "• Current flows <b>one way</b>: anode (+) → cathode (−, the stripe).<br>• <b>LED</b> light · <b>rectifier</b> AC→DC · <b>Zener</b> stable voltage · <b>Schottky</b> low drop · <b>photodiode</b> light→current · <b>TVS</b> surge protection."
+        ],
+        [
+          "🧪 Multimeter test",
+          "• <b>Diode mode</b>: red to anode → 0.5–0.7 V silicon; reversed → <b>OL</b> = good. ~0 both ways = shorted; OL both ways = open."
+        ],
+        [
+          "🦺 Safety",
+          "• 12/24 V is touch-safe but <b>high current</b> heats thin cable.<br>• 230 V input: switch off, prove dead. Bathroom: driver outside zones 0/1, IP65+ strip, SELV only."
+        ]
+      ]
+    }
+  }
+}
