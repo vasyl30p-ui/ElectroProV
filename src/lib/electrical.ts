@@ -114,20 +114,55 @@ const TUBE_SIZES: Record<number, number> = {
 
 const BREAKER_RATINGS = [10, 16, 20, 25, 32, 40, 50, 63] as const;
 
-// Base Cu ampacity (A) in conduit (UNE-HD 60364-5-52 / REBT ITC-BT-19, Method B1, PVC 70°C at 30°C ambient)
-const BASE_AMPACITY_B1_PVC: Record<number, number> = {
-  1.5: 14.5,
-  2.5: 20,
-  4: 26,
-  6: 34,
-  10: 46,
-  16: 61,
-  25: 80,
-  35: 99,
-  50: 119,
-  70: 151,
-  95: 182,
+// Base Cu ampacity (A) in conduit (UNE-HD 60364-5-52 Table B.52.2, Method B1, PVC 70°C at 30°C air)
+// 1-phase = 2 loaded conductors; 3-phase = 3 loaded conductors.
+// (At 40°C × 0.87 matches Spanish REBT ITC-BT-19 Table 1 2×PVC / 3×PVC values.)
+const BASE_AMPACITY_B1_PVC_1PH: Record<number, number> = {
+  1.5: 17.5,
+  2.5: 24,
+  4: 32,
+  6: 41,
+  10: 57,
+  16: 76,
+  25: 101,
+  35: 125,
+  50: 151,
+  70: 192,
+  95: 232,
 };
+
+const BASE_AMPACITY_B1_PVC_3PH: Record<number, number> = {
+  1.5: 15.5,
+  2.5: 21,
+  4: 28,
+  6: 36,
+  10: 50,
+  16: 68,
+  25: 89,
+  35: 110,
+  50: 134,
+  70: 171,
+  95: 207,
+};
+
+// Standard LV cable inductive reactance (~0.08 mΩ/m = 0.00008 Ω/m per UNE-HD 60364-5-52)
+const CABLE_REACTANCE_OHM_PER_M = 0.00008;
+
+function computeVoltageDropV(
+  phase: 1 | 3,
+  lengthM: number,
+  currentA: number,
+  rho: number,
+  sectionMm2: number,
+  powerFactor: number
+): number {
+  const cosPhi = Math.max(0.5, Math.min(1, powerFactor));
+  const sinPhi = Math.sqrt(Math.max(0, 1 - cosPhi * cosPhi));
+  const kPhase = phase === 3 ? Math.sqrt(3) : 2;
+  const rPerM = rho / sectionMm2;
+  const xPerM = sectionMm2 >= 16 ? CABLE_REACTANCE_OHM_PER_M : 0;
+  return kPhase * lengthM * currentA * (rPerM * cosPhi + xPerM * sinPhi);
+}
 
 // Aluminum ampacity multiplier vs copper (~0.78)
 const MATERIAL_AMPACITY_FACTOR: Record<ConductorMaterial, number> = {
@@ -313,16 +348,12 @@ export function calculateCableSizing(input: CableSizingInput, lang: Lang = 'ua')
   const breaker = breakerForCurrent(currentA, lang, curve);
   const requiredIn = breaker.rating ?? currentA;
 
-  // Step 1: Standard REBT circuit minimum section matching breaker
+  // Step 1: Standard REBT ITC-BT-25 residential circuit minimum section matching breaker
   let rebtMinSection = 1.5;
   if (requiredIn <= 10) rebtMinSection = 1.5;
   else if (requiredIn <= 16) rebtMinSection = 2.5;
   else if (requiredIn <= 20) rebtMinSection = 4;
-  else if (requiredIn <= 25) rebtMinSection = 6;
-  else if (requiredIn <= 40) rebtMinSection = 10;
-  else if (requiredIn <= 50) rebtMinSection = 16;
-  else if (requiredIn <= 63) rebtMinSection = 25;
-  else rebtMinSection = 35;
+  else rebtMinSection = 6;
 
   let governing: GoverningCriterion = 'rebt-min';
   let minSection = rebtMinSection;
@@ -338,9 +369,11 @@ export function calculateCableSizing(input: CableSizingInput, lang: Lang = 'ua')
     governing = 'al-min';
   }
 
+  const baseAmpacityTable = phase === 3 ? BASE_AMPACITY_B1_PVC_3PH : BASE_AMPACITY_B1_PVC_1PH;
+
   // Step 3: Enforce Iz >= In with installation method, ambient temp, material & grouping derating
   const thermalSection =
-    CABLE_SIZES.find((s) => BASE_AMPACITY_B1_PVC[s] * combinedFactor >= requiredIn) ??
+    CABLE_SIZES.find((s) => baseAmpacityTable[s] * combinedFactor >= requiredIn) ??
     CABLE_SIZES[CABLE_SIZES.length - 1];
 
   if (thermalSection > minSection) {
@@ -348,17 +381,14 @@ export function calculateCableSizing(input: CableSizingInput, lang: Lang = 'ua')
     governing = combinedFactor < 0.99 ? 'derating' : 'ampacity';
   }
 
-  // Step 4: Enforce voltage drop limit (ΔU <= maxDropPercent)
+  // Step 4: Enforce voltage drop limit (ΔU <= maxDropPercent) including cosφ & reactance
   let selected: number = CABLE_SIZES[CABLE_SIZES.length - 1];
   let dropV = 0;
   let dropPercent = 0;
 
   for (const section of CABLE_SIZES) {
     if (section < minSection) continue;
-    dropV =
-      phase === 3
-        ? (Math.sqrt(3) * input.lengthM * currentA * rho) / section
-        : (2 * input.lengthM * currentA * rho) / section;
+    dropV = computeVoltageDropV(phase, input.lengthM, currentA, rho, section, input.powerFactor);
     dropPercent = (dropV / voltageV) * 100;
     selected = section;
     if (dropPercent <= input.maxDropPercent) break;
@@ -368,7 +398,7 @@ export function calculateCableSizing(input: CableSizingInput, lang: Lang = 'ua')
     governing = 'voltage-drop';
   }
 
-  const baseAmpacityA = BASE_AMPACITY_B1_PVC[selected] ?? 0;
+  const baseAmpacityA = baseAmpacityTable[selected] ?? 0;
   const deratedAmpacityA = baseAmpacityA * combinedFactor;
   const coordinationOk =
     currentA <= requiredIn && (breaker.rating ? deratedAmpacityA >= breaker.rating : deratedAmpacityA >= currentA);
@@ -376,9 +406,11 @@ export function calculateCableSizing(input: CableSizingInput, lang: Lang = 'ua')
   const tubeMm = tubeDiameterForSection(selected, input.maxDropPercent === 1);
 
   // Fault-loop & short-circuit check (ITC-BT-24, worst-case L-N / L-PE loop at 230 V with c_min = 0.8)
+  // Note: pvc70 (0.021) and xlpe90 (0.0225) already include conductor operating temperature;
+  // only ref20 (0.0175) needs the 1.20 hot-conductor factor per UNE-HD 60364-4-41.
   const faultVoltageV = 230;
-  const hotFactor = input.tempMode === 'xlpe90' ? 1.25 : 1.2;
-  const rLoopOhm = (2 * input.lengthM * rho * hotFactor) / selected;
+  const faultRho = input.tempMode === 'ref20' ? rho * 1.2 : rho;
+  const rLoopOhm = (2 * input.lengthM * faultRho) / selected;
   const loopImpedanceZsOhm = sourceImpedanceOhm + rLoopOhm;
   const estimatedIccA = (0.8 * faultVoltageV) / loopImpedanceZsOhm;
   const originIccA = faultVoltageV / sourceImpedanceOhm;
@@ -592,7 +624,7 @@ export function calculateEarthSizing(input: EarthCalcInput): EarthCalcResult {
   let cpcSection: number;
   if (phaseSection <= 16) cpcSection = phaseSection;
   else if (phaseSection <= 35) cpcSection = 16;
-  else cpcSection = Math.ceil(phaseSection / 2);
+  else cpcSection = CABLE_SIZES.find((s) => s >= phaseSection / 2) ?? 50;
 
   // Main equipotential bonding (ITC-BT-18/26): half of largest PE, min 6 mm², max 25 mm² Cu,
   // snapped up to the next standard copper cross-section.
@@ -632,8 +664,8 @@ export function calculateEarthSizing(input: EarthCalcInput): EarthCalcResult {
   };
 }
 
-export function ampacityHintForSection(mm2: number): number | null {
-  return BASE_AMPACITY_B1_PVC[mm2] ?? null;
+export function ampacityHintForSection(mm2: number, phase: 1 | 3 = 1): number | null {
+  return (phase === 3 ? BASE_AMPACITY_B1_PVC_3PH : BASE_AMPACITY_B1_PVC_1PH)[mm2] ?? null;
 }
 
 export interface RcdTypeInfo {
@@ -849,6 +881,7 @@ export interface EvSizingInput {
 export interface EvSizingResult {
   powerKw: EvPowerPreset;
   supply: SystemSupplyKey;
+  poles: '2P' | '4P';
   currentA: number;
   cableMm2: number;
   breakerLabel: string;
@@ -862,6 +895,7 @@ export interface EvSizingResult {
 
 export function calculateEvCharging(input: EvSizingInput, lang: Lang = 'ua'): EvSizingResult {
   const supply: SystemSupplyKey = input.powerKw >= 11 ? '400-3' : '230-1';
+  const poles: '2P' | '4P' = supply === '400-3' ? '4P' : '2P';
   const sizing = calculateCableSizing(
     {
       powerW: input.powerKw * 1000,
@@ -885,18 +919,30 @@ export function calculateEvCharging(input: EvSizingInput, lang: Lang = 'ua'): Ev
   const cores = supply === '400-3' ? '5G' : '3G';
   const cableDesignation = `${cores}${cableMm2} RZ1-K`;
 
+  // Recompute exact voltage drop for the final cableMm2 (handles ITC-BT-52 minimum section override)
+  const finalDropV =
+    sizing.valid && cableMm2 > 0
+      ? computeVoltageDropV(sizing.phase, input.lengthM, sizing.currentA, sizing.rho, cableMm2, 0.99)
+      : 0;
+  const dropPercent = sizing.voltageV > 0 ? (finalDropV / sizing.voltageV) * 100 : 0;
+
+  const breakerLabel = sizing.breaker?.rating
+    ? `C${sizing.breaker.rating} ${poles} (${sizing.breaker.rating} A)`
+    : (sizing.breaker?.label ?? '—');
+
   return {
     powerKw: input.powerKw,
     supply,
+    poles,
     currentA: sizing.currentA,
     cableMm2,
-    breakerLabel: sizing.breaker?.label ?? '—',
+    breakerLabel,
     tubeMm,
-    dropPercent: sizing.dropPercent,
+    dropPercent,
     rcdRecommendation: input.hasInternalDc6mA ? 'A' : 'B',
     rcdNoteKey: input.hasInternalDc6mA ? 'typeA6mA' : 'typeB',
     cableDesignation,
-    valid: sizing.valid && cableMm2 <= 95,
+    valid: sizing.valid && cableMm2 <= 95 && dropPercent <= 5,
   };
 }
 

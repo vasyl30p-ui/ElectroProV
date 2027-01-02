@@ -73,6 +73,7 @@ const ENG_PANEL_TEXT: Record<
     rcdLimitLabel: string;
     overloadWarn: string;
     selectivityWarn: string;
+    selectivityWarn63: string;
     tripOverloadBtn: string;
     overloadTripped: string;
     typeALabel: string;
@@ -96,7 +97,8 @@ const ENG_PANEL_TEXT: Record<
     rcdUpgradeBtn: 'Поставити ПЗВ 63 A',
     rcdLimitLabel: 'ліній / макс. 5',
     overloadWarn: 'Перевантаження: струм перевищує номінал IGA — тепловий розчіплювач відключить щиток.',
-    selectivityWarn: 'Увага: номінал ПЗВ (40 A) нижчий за IGA (50 A)! ПЗВ на 50 A не випускаються — потрібні ПЗВ на 63 A або захист за сумою автоматів.',
+    selectivityWarn: 'Увага: номінал ПЗВ (40 A) нижчий за IGA (50 A)! ПЗВ на 50 A не випускаються — для груп із ΣPIA > 40 A (ID 2, ID 3) потрібні ПЗВ на 63 A.',
+    selectivityWarn63: 'Увага: номінал ПЗВ (40 A) нижчий за IGA (63 A)! Для груп із ΣPIA > 40 A (ID 2: 61 A, ID 3: 51 A) обовʼязкові ПЗВ на 63 A.',
     tripOverloadBtn: 'Тест перевантаження',
     overloadTripped: 'Спрацював тепловий розчіплювач головного IGA через перевантаження ліній.',
     typeALabel: 'Клас A (індукція / інвертор)',
@@ -119,7 +121,8 @@ const ENG_PANEL_TEXT: Record<
     rcdUpgradeBtn: 'Cambiar ID a 63 A',
     rcdLimitLabel: 'circuitos / máx. 5',
     overloadWarn: 'Sobrecarga: la corriente supera el calibre del IGA — el disparo térmico cortará el cuadro.',
-    selectivityWarn: 'Atención: el diferencial (40 A) es inferior al IGA (50 A). No existe ID de 50 A — se requiere ID de 63 A o limitar la suma de PIA.',
+    selectivityWarn: 'Atención: el diferencial (40 A) es inferior al IGA (50 A). No existe ID de 50 A — en grupos con ΣPIA > 40 A (ID 2, ID 3) se requiere ID de 63 A.',
+    selectivityWarn63: 'Atención: el diferencial (40 A) es inferior al IGA (63 A). En grupos con ΣPIA > 40 A (ID 2: 61 A, ID 3: 51 A) es obligatorio ID de 63 A.',
     tripOverloadBtn: 'Simular sobrecarga',
     overloadTripped: 'Disparo térmico del IGA general por sobrecarga simultánea.',
     typeALabel: 'Clase A (inducción / inverter)',
@@ -142,7 +145,8 @@ const ENG_PANEL_TEXT: Record<
     rcdUpgradeBtn: 'Set RCDs to 63 A',
     rcdLimitLabel: 'circuits / max 5',
     overloadWarn: 'Overload: active current exceeds IGA rating — thermal trip will disconnect the panel.',
-    selectivityWarn: 'Warning: 40 A RCDs are rated below the 50 A IGA. 50 A RCDs do not exist — upgrade RCDs to 63 A or coordinate upstream breakers.',
+    selectivityWarn: 'Warning: 40 A RCDs are rated below the 50 A IGA. 50 A RCDs do not exist — groups with ΣPIA > 40 A (ID 2, ID 3) require 63 A RCDs.',
+    selectivityWarn63: 'Warning: 40 A RCDs are rated below the 63 A IGA. Groups with ΣPIA > 40 A (ID 2: 61 A, ID 3: 51 A) require 63 A RCDs.',
     tripOverloadBtn: 'Simulate overload',
     overloadTripped: 'Main IGA thermal trip triggered by simultaneous overload.',
     typeALabel: 'Type A (induction / inverter)',
@@ -316,7 +320,7 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
   const bomLines = [
     `• IGA ${igaRating} A (2P, 6 kA, C${igaRating}) — ${feederMm2} Cu (${maxKw} kW)`,
     `• ${eng.spdTitle}: ${spdType} + POP 2P`,
-    `• 3× ID ${rcdRating} A / 30 mA (2× Type AC/A + 1× Type A)`,
+    `• 3× ID ${rcdRating} A / 30 mA (1× Type AC/A + 2× Type A)`,
     `• 2× PIA C10 (1.5 mm²) — C1, C8`,
     `• 3× PIA C16 (2.5 mm²) — C2, C5, C6`,
     `• 1× PIA C20 (4 mm²) — C4`,
@@ -341,6 +345,7 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
     idTitle: string;
     idDesc: string;
     rcdClass: string;
+    sumPiaA: number;
     accent: string;
     circuits: Array<{ key: keyof PanelState; rating: string; wire: string; desc: string }>;
   }> = [
@@ -351,6 +356,7 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
       idTitle: `ID 1 · ${rcdRating} A / 30 mA (${t.rcdLabel})`,
       idDesc: t.d_id1,
       rcdClass: eng.typeACLabel,
+      sumPiaA: 26,
       accent: 'text-amber-300',
       circuits: [
         { key: 'c1', rating: 'PIA C10', wire: '1.5 mm²', desc: t.d_c1 },
@@ -364,6 +370,7 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
       idTitle: `ID 2 · ${rcdRating} A / 30 mA (${t.rcdLabel})`,
       idDesc: t.d_id2,
       rcdClass: eng.typeALabel,
+      sumPiaA: 61,
       accent: 'text-orange-300',
       circuits: [
         { key: 'c3', rating: 'PIA C25', wire: '6 mm²', desc: t.d_c3 },
@@ -377,7 +384,8 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
       idKey: 'id3',
       idTitle: `ID 3 · ${rcdRating} A / 30 mA (${t.rcdLabel})`,
       idDesc: t.d_id3,
-      rcdClass: eng.typeACLabel,
+      rcdClass: eng.typeALabel,
+      sumPiaA: 51,
       accent: 'text-emerald-300',
       circuits: [
         { key: 'c6', rating: 'PIA C16', wire: '2.5 mm²', desc: t.d_c6 },
@@ -611,7 +619,7 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
           >
             <div className="flex min-w-0 flex-1 items-start gap-3">
               <AlertTriangle className="mt-0.5 h-4 w-4 shrink-0" />
-              <span>{eng.selectivityWarn.replace(/\(50\s*A\)|50\s*A\s*IGA/g, (m) => m.replace('50', String(igaRating)))}</span>
+              <span>{igaRating >= 63 ? eng.selectivityWarn63 : eng.selectivityWarn}</span>
             </div>
             <button
               type="button"
@@ -753,7 +761,14 @@ export function PanelSimulator({ lang, panel, setPanel, onBack }: PanelSimulator
                 <div>
                   <div className={`text-xs font-semibold leading-snug ${g.accent}`}>{g.title}</div>
                   <div className="mt-0.5 font-mono text-[10px] text-slate-500">
-                    {g.circuits.length}/5 {eng.rcdLimitLabel} · {g.rcdClass}
+                    {g.circuits.length}/5 {eng.rcdLimitLabel} · {g.rcdClass} ·{' '}
+                    <span
+                      className={
+                        rcdUnderRated && g.sumPiaA > rcdRating ? 'font-bold text-amber-300' : 'text-slate-400'
+                      }
+                    >
+                      ΣPIA {g.sumPiaA} A
+                    </span>
                   </div>
                 </div>
                 <button

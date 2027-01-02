@@ -400,7 +400,7 @@ export function EvBalanceModule({ lang, onBack }: EvBalanceModuleProps) {
               <div className="flex items-center justify-between py-2.5">
                 <span className="text-slate-400">{t.evRcdLabel}</span>
                 <span className="font-mono font-bold text-sky-300 tabular-nums">
-                  Type {evResult.rcdRecommendation} · 30 mA
+                  Type {evResult.rcdRecommendation} · 30 mA ({evResult.poles})
                 </span>
               </div>
               <div className="flex items-center justify-between py-2.5">
@@ -546,7 +546,9 @@ export function EvBalanceModule({ lang, onBack }: EvBalanceModuleProps) {
               <div className="rounded-xl bg-[#090e17] p-3">
                 <div className="text-[10px] text-slate-500">{t.recBreaker}</div>
                 <div className="mt-0.5 text-sm font-bold text-emerald-300">
-                  C{balResult.recommendedMainInA}
+                  {!balResult.valid || balResult.totalInstalledW === 0
+                    ? '—'
+                    : `C${balResult.recommendedMainInA} 4P`}
                 </div>
               </div>
             </div>
