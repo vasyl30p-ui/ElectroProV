@@ -63,7 +63,7 @@ export function HomeView({
       meta: 'IGA · SPD · ID · BOM',
       icon: <AnimatedPanelIcon className="h-7 w-7" />,
       className:
-        'bg-[#0d1829] border-sky-500/35 hover:border-sky-400/80 shadow-[0_0_24px_-10px_rgba(56,189,248,0.45)]',
+        'bg-gradient-to-br from-[#0e2038] via-[#0b1628] to-[#09111f] border-sky-500/35 hover:border-sky-400/80 shadow-[0_0_24px_-10px_rgba(56,189,248,0.45)]',
       glowColor: 'rgba(56, 189, 248, 0.24)',
       glowEdge: 'rgba(56, 189, 248, 0.85)',
       iconStyle:
@@ -77,7 +77,7 @@ export function HomeView({
       meta: 'Cu/Al · B/C/D · Zs · ΔU',
       icon: <AnimatedCalcIcon className="h-7 w-7" />,
       className:
-        'bg-[#0b1b29] border-cyan-500/35 hover:border-cyan-400/80 shadow-[0_0_24px_-10px_rgba(34,211,238,0.45)]',
+        'bg-gradient-to-br from-[#0a2433] via-[#0a1826] to-[#09111f] border-cyan-500/35 hover:border-cyan-400/80 shadow-[0_0_24px_-10px_rgba(34,211,238,0.45)]',
       glowColor: 'rgba(34, 211, 238, 0.24)',
       glowEdge: 'rgba(34, 211, 238, 0.85)',
       iconStyle:
@@ -91,7 +91,7 @@ export function HomeView({
       meta: 'ITC-BT-17–27',
       icon: <AnimatedNormsIcon className="h-7 w-7" />,
       className:
-        'bg-[#11162b] border-indigo-500/35 hover:border-indigo-400/80 shadow-[0_0_24px_-10px_rgba(129,140,248,0.4)]',
+        'bg-gradient-to-br from-[#161b38] via-[#101428] to-[#09111f] border-indigo-500/35 hover:border-indigo-400/80 shadow-[0_0_24px_-10px_rgba(129,140,248,0.4)]',
       glowColor: 'rgba(129, 140, 248, 0.24)',
       glowEdge: 'rgba(129, 140, 248, 0.8)',
       iconStyle:
@@ -105,7 +105,7 @@ export function HomeView({
       meta: `${termsCount} UA / ES / EN`,
       icon: <AnimatedDictIcon className="h-7 w-7" />,
       className:
-        'bg-[#0f172a] border-blue-500/35 hover:border-blue-400/80 shadow-[0_0_24px_-10px_rgba(96,165,250,0.4)]',
+        'bg-gradient-to-br from-[#101e36] via-[#0d1627] to-[#09111f] border-blue-500/35 hover:border-blue-400/80 shadow-[0_0_24px_-10px_rgba(96,165,250,0.4)]',
       glowColor: 'rgba(96, 165, 250, 0.22)',
       glowEdge: 'rgba(96, 165, 250, 0.8)',
       iconStyle:

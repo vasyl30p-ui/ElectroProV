@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.electro.espana",
+      "sha256_cert_fingerprints": [
+        "B2:28:EA:13:EB:0A:C9:E8:79:D0:ED:E3:0C:4C:07:96:EC:B7:F9:65:42:7B:75:34:B6:15:B5:D3:CB:CF:6D:65"
+      ]
+    }
+  }
+]
